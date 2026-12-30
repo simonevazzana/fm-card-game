@@ -1,0 +1,29 @@
+{
+  "name": "fm-card-game",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "packageManager": "pnpm@12.31.0",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev": "pnpm build:packages && pnpm --parallel --filter @fm-card-game/web --filter @fm-card-game/server dev",
+    "dev:web": "pnpm --filter @fm-card-game/web dev",
+    "dev:server": "pnpm build:packages && pnpm --filter @fm-card-game/server dev",
+    "build": "pnpm -r build",
+    "build:packages": "pnpm --filter @fm-card-game/protocol --filter @fm-card-game/game-engine build",
+    "start:server": "pnpm --filter @fm-card-game/server start",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm build:packages && pnpm -r typecheck",
+    "preview": "pnpm --filter @fm-card-game/web preview",
+    "generate:pwa-assets": "pnpm --filter @fm-card-game/web generate:pwa-assets"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.5",
+    "eslint": "9.39.5",
+    "globals": "^16.0.0",
+    "typescript": "~5.8.3",
+    "typescript-eslint": "8.30.1"
+  }
+}
