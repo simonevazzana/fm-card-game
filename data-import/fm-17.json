@@ -1,0 +1,4424 @@
+
+[
+  {
+    "name": "Aaron Crump",
+    "positions": [
+      "Cc",
+      "Trq"
+    ],
+    "dateOfBirth": "2002-04-04",
+    "height": 169,
+    "team": "Freiburg",
+    "bonusCards": [
+      {
+        "type": "intenseEnforcer",
+        "season": "2026/27"
+      }
+    ],
+    "season": "2026/27",
+    "age": 24,
+    "seasonStats": {
+      "appearances": 23,
+      "goals": 0,
+      "assists": 0,
+      "avgRating": 6.85,
+      "avgFantaRating": 6.85
+    },
+    "ratings": {
+      "mental": 83,
+      "physical": 63,
+      "technical": 82,
+      "shooting": 58,
+      "defence": 62,
+      "overall": 73
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Abdou Diakhate",
+    "positions": [
+      "M",
+      "Cc"
+    ],
+    "dateOfBirth": "1998-12-31",
+    "height": 180,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2029/30",
+    "age": 31,
+    "seasonStats": {
+      "appearances": 30,
+      "goals": 9,
+      "assists": 3,
+      "avgRating": 7.24,
+      "avgFantaRating": 8.24
+    },
+    "ratings": {
+      "mental": 83,
+      "physical": 84,
+      "technical": 66,
+      "shooting": 58,
+      "defence": 73,
+      "overall": 77
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Abdou Diakhate",
+    "positions": [
+      "M",
+      "Cc"
+    ],
+    "dateOfBirth": "1998-12-31",
+    "height": 180,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2027/28",
+    "age": 29,
+    "seasonStats": {
+      "appearances": 26,
+      "goals": 6,
+      "assists": 2,
+      "avgRating": 7.13,
+      "avgFantaRating": 7.9
+    },
+    "ratings": {
+      "mental": 82,
+      "physical": 83,
+      "technical": 65,
+      "shooting": 57,
+      "defence": 72,
+      "overall": 76
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Abdou Diakhate",
+    "positions": [
+      "M",
+      "Cc"
+    ],
+    "dateOfBirth": "1998-12-31",
+    "height": 180,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2026/27",
+    "age": 28,
+    "seasonStats": {
+      "appearances": 12,
+      "goals": 2,
+      "assists": 1,
+      "avgRating": 7.28,
+      "avgFantaRating": 7.86
+    },
+    "ratings": {
+      "mental": 81,
+      "physical": 82,
+      "technical": 64,
+      "shooting": 56,
+      "defence": 71,
+      "overall": 75
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Abdou Diakhate",
+    "positions": [
+      "M",
+      "Cc"
+    ],
+    "dateOfBirth": "1998-12-31",
+    "height": 180,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2028/29",
+    "age": 30,
+    "seasonStats": {
+      "appearances": 27,
+      "goals": 4,
+      "assists": 3,
+      "avgRating": 7.14,
+      "avgFantaRating": 7.7
+    },
+    "ratings": {
+      "mental": 79,
+      "physical": 80,
+      "technical": 62,
+      "shooting": 54,
+      "defence": 69,
+      "overall": 73
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Andreas Beutel",
+    "positions": [
+      "M",
+      "Cc",
+      "Ad"
+    ],
+    "dateOfBirth": "2002-08-19",
+    "height": 191,
+    "team": "Freiburg",
+    "bonusCards": [
+      {
+        "type": "clubCaptain",
+        "season": "2028/29",
+        "description": "Add a silver Champions League medal, and set the image at night in a big stadium",
+        "age": 26
+      }
+    ],
+    "season": "2021/22",
+    "age": 19,
+    "seasonStats": {
+      "appearances": 34,
+      "goals": 7,
+      "assists": 13,
+      "avgRating": 7.54,
+      "avgFantaRating": 8.54
+    },
+    "ratings": {
+      "mental": 73,
+      "physical": 85,
+      "technical": 71,
+      "shooting": 58,
+      "defence": 64,
+      "overall": 73
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Andreas Beutel",
+    "positions": [
+      "M",
+      "Cc",
+      "Ad"
+    ],
+    "dateOfBirth": "2002-08-19",
+    "height": 191,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2024/25",
+    "age": 22,
+    "seasonStats": {
+      "appearances": 31,
+      "goals": 3,
+      "assists": 3,
+      "avgRating": 7.2,
+      "avgFantaRating": 7.59
+    },
+    "ratings": {
+      "mental": 72,
+      "physical": 84,
+      "technical": 70,
+      "shooting": 57,
+      "defence": 63,
+      "overall": 72
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Andreas Beutel",
+    "positions": [
+      "M",
+      "Cc",
+      "Ad"
+    ],
+    "dateOfBirth": "2002-08-19",
+    "height": 191,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2022/23",
+    "age": 20,
+    "seasonStats": {
+      "appearances": 29,
+      "goals": 2,
+      "assists": 3,
+      "avgRating": 7.06,
+      "avgFantaRating": 7.37
+    },
+    "ratings": {
+      "mental": 71,
+      "physical": 83,
+      "technical": 69,
+      "shooting": 56,
+      "defence": 62,
+      "overall": 71
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Andreas Beutel",
+    "positions": [
+      "M",
+      "Cc",
+      "Ad"
+    ],
+    "dateOfBirth": "2002-08-19",
+    "height": 191,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2023/24",
+    "age": 21,
+    "seasonStats": {
+      "appearances": 29,
+      "goals": 1,
+      "assists": 1,
+      "avgRating": 6.97,
+      "avgFantaRating": 7.11
+    },
+    "ratings": {
+      "mental": 69,
+      "physical": 81,
+      "technical": 67,
+      "shooting": 54,
+      "defence": 60,
+      "overall": 69
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "António Gaspar",
+    "positions": [
+      "Pc"
+    ],
+    "dateOfBirth": "2004-01-09",
+    "height": 184,
+    "team": "Freiburg",
+    "bonusCards": [
+      {
+        "type": "hattrickHero",
+        "season": "2025/26",
+        "description": "In his celebration, he's showing a 4 with his hand, against Borussia Moenchengladbach in the early evening"
+      }
+    ],
+    "season": "2025/26",
+    "age": 22,
+    "seasonStats": {
+      "appearances": 33,
+      "goals": 17,
+      "assists": 11,
+      "avgRating": 7.3,
+      "avgFantaRating": 9.18
+    },
+    "ratings": {
+      "mental": 76,
+      "physical": 79,
+      "technical": 72,
+      "shooting": 85,
+      "defence": 57,
+      "overall": 80
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "António Gaspar",
+    "positions": [
+      "Pc"
+    ],
+    "dateOfBirth": "2004-01-09",
+    "height": 184,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2023/24",
+    "age": 20,
+    "seasonStats": {
+      "appearances": 32,
+      "goals": 16,
+      "assists": 5,
+      "avgRating": 7.18,
+      "avgFantaRating": 8.84
+    },
+    "ratings": {
+      "mental": 75,
+      "physical": 78,
+      "technical": 71,
+      "shooting": 84,
+      "defence": 56,
+      "overall": 79
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "António Gaspar",
+    "positions": [
+      "Pc"
+    ],
+    "dateOfBirth": "2004-01-09",
+    "height": 184,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2024/25",
+    "age": 21,
+    "seasonStats": {
+      "appearances": 28,
+      "goals": 7,
+      "assists": 15,
+      "avgRating": 7.17,
+      "avgFantaRating": 8.46
+    },
+    "ratings": {
+      "mental": 74,
+      "physical": 77,
+      "technical": 70,
+      "shooting": 83,
+      "defence": 55,
+      "overall": 78
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "António Gaspar",
+    "positions": [
+      "Pc"
+    ],
+    "dateOfBirth": "2004-01-09",
+    "height": 184,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2022/23",
+    "age": 19,
+    "seasonStats": {
+      "appearances": 19,
+      "goals": 5,
+      "assists": 0,
+      "avgRating": 6.77,
+      "avgFantaRating": 7.56
+    },
+    "ratings": {
+      "mental": 72,
+      "physical": 75,
+      "technical": 68,
+      "shooting": 81,
+      "defence": 53,
+      "overall": 76
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Ariel Alves",
+    "positions": [
+      "Dc",
+      "M",
+      "Cc"
+    ],
+    "dateOfBirth": "2006-05-09",
+    "height": 189,
+    "team": "Freiburg",
+    "bonusCards": [
+      {
+        "type": "awardWinner",
+        "season": "2026/27",
+        "description": "Add the European Golden Boy award, put him in a suit and tie and set the image on a prize ceremony stage"
+      }
+    ],
+    "season": "2026/27",
+    "age": 20,
+    "seasonStats": {
+      "appearances": 21,
+      "goals": 4,
+      "assists": 2,
+      "avgRating": 7.13,
+      "avgFantaRating": 7.8
+    },
+    "ratings": {
+      "mental": 81,
+      "physical": 91,
+      "technical": 56,
+      "shooting": 48,
+      "defence": 77,
+      "overall": 77
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Ariel Alves",
+    "positions": [
+      "Dc",
+      "M",
+      "Cc"
+    ],
+    "dateOfBirth": "2006-05-09",
+    "height": 189,
+    "team": "Freiburg",
+    "bonusCards": [
+      {
+        "type": "intenseEnforcer",
+        "season": "2027/28"
+      }
+    ],
+    "season": "2027/28",
+    "age": 21,
+    "seasonStats": {
+      "appearances": 23,
+      "goals": 3,
+      "assists": 4,
+      "avgRating": 7.14,
+      "avgFantaRating": 7.71
+    },
+    "ratings": {
+      "mental": 80,
+      "physical": 90,
+      "technical": 55,
+      "shooting": 47,
+      "defence": 76,
+      "overall": 76
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Ariel Alves",
+    "positions": [
+      "Dc",
+      "M",
+      "Cc"
+    ],
+    "dateOfBirth": "2006-05-09",
+    "height": 189,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2028/29",
+    "age": 22,
+    "seasonStats": {
+      "appearances": 24,
+      "goals": 3,
+      "assists": 2,
+      "avgRating": 7.22,
+      "avgFantaRating": 7.68
+    },
+    "ratings": {
+      "mental": 79,
+      "physical": 89,
+      "technical": 54,
+      "shooting": 46,
+      "defence": 75,
+      "overall": 75
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Ariel Alves",
+    "positions": [
+      "Dc",
+      "M",
+      "Cc"
+    ],
+    "dateOfBirth": "2006-05-09",
+    "height": 189,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2029/30",
+    "age": 23,
+    "seasonStats": {
+      "appearances": 28,
+      "goals": 4,
+      "assists": 1,
+      "avgRating": 7.17,
+      "avgFantaRating": 7.63
+    },
+    "ratings": {
+      "mental": 77,
+      "physical": 87,
+      "technical": 52,
+      "shooting": 44,
+      "defence": 73,
+      "overall": 73
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Artur Walther",
+    "positions": [
+      "M",
+      "Cc"
+    ],
+    "dateOfBirth": "2003-04-17",
+    "height": 184,
+    "team": "Trento",
+    "bonusCards": [],
+    "season": "2022/23",
+    "age": 19,
+    "seasonStats": {
+      "appearances": 33,
+      "goals": 5,
+      "assists": 6,
+      "avgRating": 7.2,
+      "avgFantaRating": 7.84
+    },
+    "ratings": {
+      "mental": 74,
+      "physical": 76,
+      "technical": 55,
+      "shooting": 51,
+      "defence": 75,
+      "overall": 70
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Artur Walther",
+    "positions": [
+      "M",
+      "Cc"
+    ],
+    "dateOfBirth": "2003-04-17",
+    "height": 184,
+    "team": "Trento",
+    "bonusCards": [],
+    "season": "2021/22",
+    "age": 18,
+    "seasonStats": {
+      "appearances": 17,
+      "goals": 2,
+      "assists": 0,
+      "avgRating": 7.14,
+      "avgFantaRating": 7.49
+    },
+    "ratings": {
+      "mental": 72,
+      "physical": 74,
+      "technical": 53,
+      "shooting": 49,
+      "defence": 73,
+      "overall": 68
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Bruno Cantoni",
+    "positions": [
+      "M",
+      "Cc",
+      "Trq"
+    ],
+    "dateOfBirth": "2003-08-06",
+    "height": 175,
+    "team": "Trento",
+    "bonusCards": [],
+    "season": "2022/23",
+    "age": 19,
+    "seasonStats": {
+      "appearances": 32,
+      "goals": 2,
+      "assists": 5,
+      "avgRating": 7.02,
+      "avgFantaRating": 7.36
+    },
+    "ratings": {
+      "mental": 55,
+      "physical": 68,
+      "technical": 65,
+      "shooting": 50,
+      "defence": 65,
+      "overall": 62
+    },
+    "rarity": "bronze"
+  },
+  {
+    "name": "Bruno Cantoni",
+    "positions": [
+      "M",
+      "Cc",
+      "Trq"
+    ],
+    "dateOfBirth": "2003-08-06",
+    "height": 175,
+    "team": "Trento",
+    "bonusCards": [],
+    "season": "2021/22",
+    "age": 18,
+    "seasonStats": {
+      "appearances": 14,
+      "goals": 0,
+      "assists": 0,
+      "avgRating": 6.69,
+      "avgFantaRating": 6.69
+    },
+    "ratings": {
+      "mental": 53,
+      "physical": 66,
+      "technical": 63,
+      "shooting": 48,
+      "defence": 63,
+      "overall": 60
+    },
+    "rarity": "bronze"
+  },
+  {
+    "name": "Carlos García",
+    "positions": [
+      "Trq",
+      "Pc"
+    ],
+    "dateOfBirth": "2001-03-05",
+    "height": 184,
+    "team": "Schalke 04",
+    "bonusCards": [
+      {
+        "type": "nightmareFuel",
+        "season": "2023/24"
+      }
+    ],
+    "season": "2023/24",
+    "age": 22,
+    "seasonStats": {
+      "appearances": 34,
+      "goals": 34,
+      "assists": 9,
+      "avgRating": 7.71,
+      "avgFantaRating": 10.97
+    },
+    "ratings": {
+      "mental": 93,
+      "physical": 95,
+      "technical": 73,
+      "shooting": 79,
+      "defence": 53,
+      "overall": 84
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Cristiano Ronaldo",
+    "positions": [
+      "Por"
+    ],
+    "dateOfBirth": "2014-06-11",
+    "height": 189,
+    "team": "Freiburg",
+    "bonusCards": [
+      {
+        "type": "memeMaster",
+        "season": "2030/31",
+        "description": "Make him do the original Cristiano Ronaldo's SIUUUUU celebration, along with a couple of teammates. Make sure that he is in a goalkeeper kit"
+      }
+    ],
+    "season": "2030/31",
+    "age": 16,
+    "seasonStats": {
+      "appearances": 0,
+      "goalsConceded": 0,
+      "cleanSheets": 0,
+      "avgRating": null,
+      "avgFantaRating": null
+    },
+    "ratings": {
+      "mental": 55,
+      "physical": 56,
+      "goalkeeper": 62,
+      "overall": 61
+    },
+    "rarity": "bronze"
+  },
+  {
+    "name": "Daniel Medina",
+    "positions": [
+      "Por"
+    ],
+    "dateOfBirth": "2004-07-15",
+    "height": 183,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2030/31",
+    "age": 26,
+    "seasonStats": {
+      "appearances": 3,
+      "goalsConceded": 2,
+      "cleanSheets": 1,
+      "avgRating": 7.07,
+      "avgFantaRating": 6.74
+    },
+    "ratings": {
+      "mental": 55,
+      "physical": 61,
+      "goalkeeper": 76,
+      "overall": 72
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Demis Ruaben",
+    "positions": [
+      "Dd",
+      "Dc"
+    ],
+    "dateOfBirth": "2003-03-08",
+    "height": 179,
+    "team": "Trento",
+    "bonusCards": [
+      {
+        "type": "rookie",
+        "season": "2019/20"
+      }      
+    ],
+    "season": "2019/20",
+    "age": 16,
+    "seasonStats": {
+      "appearances": 35,
+      "goals": 3,
+      "assists": 0,
+      "avgRating": 6.84,
+      "avgFantaRating": 7.1
+    },
+    "ratings": {
+      "mental": 76,
+      "physical": 73,
+      "technical": 42,
+      "shooting": 42,
+      "defence": 76,
+      "overall": 72
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Demis Ruaben",
+    "positions": [
+      "Dd",
+      "Dc"
+    ],
+    "dateOfBirth": "2003-03-08",
+    "height": 179,
+    "team": "Trento",
+    "bonusCards": [],
+    "season": "2022/23",
+    "age": 19,
+    "seasonStats": {
+      "appearances": 28,
+      "goals": 1,
+      "assists": 0,
+      "avgRating": 6.96,
+      "avgFantaRating": 7.07
+    },
+    "ratings": {
+      "mental": 74,
+      "physical": 71,
+      "technical": 40,
+      "shooting": 40,
+      "defence": 74,
+      "overall": 70
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Emirhan Yüce",
+    "positions": [
+      "Pc"
+    ],
+    "dateOfBirth": "2006-01-26",
+    "height": 182,
+    "team": "Chelsea",
+    "bonusCards": [
+      {
+        "type": "nightmareFuel",
+        "season": "2028/29",
+        "description": "Add a gold Champions League medal, along with the trophy, and set the image at night in a big stadium",
+        "age": 23
+      }
+    ],
+    "season": "2030/31",
+    "age": 25,
+    "seasonStats": {
+      "appearances": 21,
+      "goals": 11,
+      "assists": 2,
+      "avgRating": 7.16,
+      "avgFantaRating": 8.83
+    },
+    "ratings": {
+      "mental": 82,
+      "physical": 88,
+      "technical": 78,
+      "shooting": 85,
+      "defence": 54,
+      "overall": 84
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Erich Schreckinger-Murphy",
+    "positions": [
+      "M",
+      "Cc"
+    ],
+    "dateOfBirth": "2007-10-13",
+    "height": 182,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2030/31",
+    "age": 23,
+    "seasonStats": {
+      "appearances": 17,
+      "goals": 3,
+      "assists": 3,
+      "avgRating": 7.29,
+      "avgFantaRating": 8.0
+    },
+    "ratings": {
+      "mental": 94,
+      "physical": 80,
+      "technical": 62,
+      "shooting": 56,
+      "defence": 78,
+      "overall": 79
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Erik",
+    "positions": [
+      "Por"
+    ],
+    "dateOfBirth": "2005-02-11",
+    "height": 187,
+    "team": "Freiburg",
+    "bonusCards": [
+      {
+        "type": "awardWinner",
+        "season": "2029/30",
+        "description": "Add the World Cup, along with the World Cup Golden Glove and a world cup gold medal"
+      }
+    ],
+    "season": "2029/30",
+    "age": 24,
+    "seasonStats": {
+      "appearances": 34,
+      "goalsConceded": 26,
+      "cleanSheets": 14,
+      "avgRating": 6.93,
+      "avgFantaRating": 6.58
+    },
+    "ratings": {
+      "mental": 82,
+      "physical": 76,
+      "goalkeeper": 92,
+      "overall": 89
+    },
+    "rarity": "diamond"
+  },
+  {
+    "name": "Erik",
+    "positions": [
+      "Por"
+    ],
+    "dateOfBirth": "2005-02-11",
+    "height": 187,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2030/31",
+    "age": 25,
+    "seasonStats": {
+      "appearances": 32,
+      "goalsConceded": 30,
+      "cleanSheets": 13,
+      "avgRating": 6.9,
+      "avgFantaRating": 6.37
+    },
+    "ratings": {
+      "mental": 80,
+      "physical": 74,
+      "goalkeeper": 90,
+      "overall": 87
+    },
+    "rarity": "diamond"
+  },
+  {
+    "name": "Erwin Feik",
+    "positions": [
+      "Por"
+    ],
+    "dateOfBirth": "2002-08-10",
+    "height": 190,
+    "team": "Freiburg",
+    "bonusCards": [
+      {
+        "type": "rookie",
+        "season": "2020/21",
+        "age": 18
+      }
+    ],
+    "season": "2021/22",
+    "age": 19,
+    "seasonStats": {
+      "appearances": 10,
+      "goalsConceded": 7,
+      "cleanSheets": 5,
+      "avgRating": 6.79,
+      "avgFantaRating": 6.59
+    },
+    "ratings": {
+      "mental": 74,
+      "physical": 58,
+      "goalkeeper": 80,
+      "overall": 77
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Erwin Feik",
+    "positions": [
+      "Por"
+    ],
+    "dateOfBirth": "2002-08-10",
+    "height": 190,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2027/28",
+    "age": 25,
+    "seasonStats": {
+      "appearances": 2,
+      "goalsConceded": 2,
+      "cleanSheets": 1,
+      "avgRating": 6.9,
+      "avgFantaRating": 6.4
+    },
+    "ratings": {
+      "mental": 73,
+      "physical": 57,
+      "goalkeeper": 79,
+      "overall": 76
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Erwin Feik",
+    "positions": [
+      "Por"
+    ],
+    "dateOfBirth": "2002-08-10",
+    "height": 190,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2024/25",
+    "age": 22,
+    "seasonStats": {
+      "appearances": 32,
+      "goalsConceded": 37,
+      "cleanSheets": 10,
+      "avgRating": 6.88,
+      "avgFantaRating": 6.04
+    },
+    "ratings": {
+      "mental": 72,
+      "physical": 56,
+      "goalkeeper": 78,
+      "overall": 75
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Erwin Feik",
+    "positions": [
+      "Por"
+    ],
+    "dateOfBirth": "2002-08-10",
+    "height": 190,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2025/26",
+    "age": 23,
+    "seasonStats": {
+      "appearances": 34,
+      "goalsConceded": 44,
+      "cleanSheets": 12,
+      "avgRating": 6.81,
+      "avgFantaRating": 5.87
+    },
+    "ratings": {
+      "mental": 70,
+      "physical": 54,
+      "goalkeeper": 76,
+      "overall": 73
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Fernando Camplone",
+    "positions": [
+      "Cc",
+      "Trq"
+    ],
+    "dateOfBirth": "2008-02-12",
+    "height": 175,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2026/27",
+    "age": 18,
+    "seasonStats": {
+      "appearances": 11,
+      "goals": 2,
+      "assists": 2,
+      "avgRating": 6.89,
+      "avgFantaRating": 7.62
+    },
+    "ratings": {
+      "mental": 80,
+      "physical": 80,
+      "technical": 64,
+      "shooting": 57,
+      "defence": 60,
+      "overall": 68
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Fernando Camplone",
+    "positions": [
+      "Cc",
+      "Trq"
+    ],
+    "dateOfBirth": "2008-02-12",
+    "height": 175,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2027/28",
+    "age": 19,
+    "seasonStats": {
+      "appearances": 5,
+      "goals": 1,
+      "assists": 0,
+      "avgRating": 6.9,
+      "avgFantaRating": 7.5
+    },
+    "ratings": {
+      "mental": 79,
+      "physical": 79,
+      "technical": 63,
+      "shooting": 56,
+      "defence": 59,
+      "overall": 67
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Fernando Camplone",
+    "positions": [
+      "Cc",
+      "Trq"
+    ],
+    "dateOfBirth": "2008-02-12",
+    "height": 175,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2028/29",
+    "age": 20,
+    "seasonStats": {
+      "appearances": 16,
+      "goals": 2,
+      "assists": 1,
+      "avgRating": 6.83,
+      "avgFantaRating": 7.27
+    },
+    "ratings": {
+      "mental": 78,
+      "physical": 78,
+      "technical": 62,
+      "shooting": 55,
+      "defence": 58,
+      "overall": 66
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Fernando Camplone",
+    "positions": [
+      "Cc",
+      "Trq"
+    ],
+    "dateOfBirth": "2008-02-12",
+    "height": 175,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2029/30",
+    "age": 21,
+    "seasonStats": {
+      "appearances": 3,
+      "goals": 0,
+      "assists": 0,
+      "avgRating": 6.9,
+      "avgFantaRating": 6.9
+    },
+    "ratings": {
+      "mental": 76,
+      "physical": 76,
+      "technical": 60,
+      "shooting": 53,
+      "defence": 56,
+      "overall": 64
+    },
+    "rarity": "bronze"
+  },
+  {
+    "name": "Fernando Rodrigues",
+    "positions": [
+      "Cc",
+      "Trq"
+    ],
+    "dateOfBirth": "2001-10-25",
+    "height": 171,
+    "team": "Trento",
+    "bonusCards": [],
+    "season": "2022/23",
+    "age": 21,
+    "seasonStats": {
+      "appearances": 38,
+      "goals": 3,
+      "assists": 5,
+      "avgRating": 7.12,
+      "avgFantaRating": 7.49
+    },
+    "ratings": {
+      "mental": 65,
+      "physical": 66,
+      "technical": 60,
+      "shooting": 47,
+      "defence": 52,
+      "overall": 58
+    },
+    "rarity": "bronze"
+  },
+  {
+    "name": "Fernando Rodrigues",
+    "positions": [
+      "Cc",
+      "Trq"
+    ],
+    "dateOfBirth": "2001-10-25",
+    "height": 171,
+    "team": "Trento",
+    "bonusCards": [
+      {
+        "type": "intenseEnforcer",
+        "season": "2020/21"
+      }
+    ],
+    "season": "2020/21",
+    "age": 19,
+    "seasonStats": {
+      "appearances": 33,
+      "goals": 3,
+      "assists": 0,
+      "avgRating": 6.94,
+      "avgFantaRating": 7.21
+    },
+    "ratings": {
+      "mental": 63,
+      "physical": 64,
+      "technical": 58,
+      "shooting": 45,
+      "defence": 50,
+      "overall": 56
+    },
+    "rarity": "bronze"
+  },
+  {
+    "name": "Frank Taylor",
+    "positions": [
+      "Cc",
+      "Trq"
+    ],
+    "dateOfBirth": "2013-01-06",
+    "height": 175,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2030/31",
+    "age": 18,
+    "seasonStats": {
+      "appearances": 20,
+      "goals": 2,
+      "assists": 2,
+      "avgRating": 6.78,
+      "avgFantaRating": 7.18
+    },
+    "ratings": {
+      "mental": 89,
+      "physical": 78,
+      "technical": 78,
+      "shooting": 60,
+      "defence": 59,
+      "overall": 74
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Frank Taylor",
+    "positions": [
+      "Cc",
+      "Trq"
+    ],
+    "dateOfBirth": "2013-01-06",
+    "height": 175,
+    "team": "Freiburg",
+    "bonusCards": [
+      {
+        "type": "rookie",
+        "season": "2029/30"
+      }
+    ],
+    "season": "2029/30",
+    "age": 17,
+    "seasonStats": {
+      "appearances": 0,
+      "goals": 0,
+      "assists": 0,
+      "avgRating": null,
+      "avgFantaRating": null
+    },
+    "ratings": {
+      "mental": 87,
+      "physical": 76,
+      "technical": 76,
+      "shooting": 58,
+      "defence": 57,
+      "overall": 72
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Frans Fledderus",
+    "positions": [
+      "Cc",
+      "Trq"
+    ],
+    "dateOfBirth": "2006-09-27",
+    "height": 182,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2030/31",
+    "age": 24,
+    "seasonStats": {
+      "appearances": 16,
+      "goals": 2,
+      "assists": 0,
+      "avgRating": 6.93,
+      "avgFantaRating": 7.3
+    },
+    "ratings": {
+      "mental": 78,
+      "physical": 90,
+      "technical": 84,
+      "shooting": 69,
+      "defence": 75,
+      "overall": 79
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Frans Fledderus",
+    "positions": [
+      "Cc",
+      "Trq"
+    ],
+    "dateOfBirth": "2006-09-27",
+    "height": 182,
+    "team": "Freiburg",
+    "bonusCards": [
+      {
+        "type": "luckyLoanee",
+        "season": "2028/29"
+      }
+    ],
+    "season": "2028/29",
+    "age": 22,
+    "seasonStats": {
+      "appearances": 24,
+      "goals": 0,
+      "assists": 1,
+      "avgRating": 6.97,
+      "avgFantaRating": 7.01
+    },
+    "ratings": {
+      "mental": 76,
+      "physical": 88,
+      "technical": 82,
+      "shooting": 67,
+      "defence": 73,
+      "overall": 77
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Frans Fledderus",
+    "positions": [
+      "Cc",
+      "Trq"
+    ],
+    "dateOfBirth": "2006-09-27",
+    "height": 182,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2029/30",
+    "age": 23,
+    "seasonStats": {
+      "appearances": 25,
+      "goals": 1,
+      "assists": 0,
+      "avgRating": 6.86,
+      "avgFantaRating": 6.98
+    },
+    "ratings": {
+      "mental": 74,
+      "physical": 86,
+      "technical": 80,
+      "shooting": 65,
+      "defence": 71,
+      "overall": 75
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Giorgio Gentile",
+    "positions": [
+      "M",
+      "Cc"
+    ],
+    "dateOfBirth": "2001-02-07",
+    "height": 180,
+    "team": "Trento",
+    "bonusCards": [],
+    "season": "2020/21",
+    "age": 19,
+    "seasonStats": {
+      "appearances": 35,
+      "goals": 5,
+      "assists": 5,
+      "avgRating": 7.25,
+      "avgFantaRating": 7.82
+    },
+    "ratings": {
+      "mental": 78,
+      "physical": 75,
+      "technical": 70,
+      "shooting": 60,
+      "defence": 75,
+      "overall": 74
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Giorgio Gentile",
+    "positions": [
+      "M",
+      "Cc"
+    ],
+    "dateOfBirth": "2001-02-07",
+    "height": 180,
+    "team": "Trento",
+    "bonusCards": [
+      {
+        "type": "intenseEnforcer",
+        "season": "2019/20"
+      },
+      {
+        "type": "luckyLoanee",
+        "season": "2019/20"
+      }
+    ],
+    "season": "2019/20",
+    "age": 18,
+    "seasonStats": {
+      "appearances": 40,
+      "goals": 2,
+      "assists": 4,
+      "avgRating": 7.06,
+      "avgFantaRating": 7.31
+    },
+    "ratings": {
+      "mental": 76,
+      "physical": 73,
+      "technical": 68,
+      "shooting": 58,
+      "defence": 73,
+      "overall": 72
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Ignacio Basterrechea",
+    "positions": [
+      "Trq",
+      "Ad",
+      "Pc"
+    ],
+    "dateOfBirth": "2009-04-27",
+    "height": 186,
+    "team": "Freiburg",
+    "bonusCards": [
+      {
+        "type": "awardWinner",
+        "season": "2030/31",
+        "description": "He has the Bundesliga player of the season trophy in his hand, and nearby his teammates are celebrating with the Bundesliga trophy. They're all on the bus parade"
+      },
+      {
+        "type": "hattrickHero",
+        "season": "2030/31"
+      }
+    ],
+    "season": "2030/31",
+    "age": 21,
+    "seasonStats": {
+      "appearances": 30,
+      "goals": 24,
+      "assists": 13,
+      "avgRating": 7.51,
+      "avgFantaRating": 10.34
+    },
+    "ratings": {
+      "mental": 78,
+      "physical": 89,
+      "technical": 84,
+      "shooting": 96,
+      "defence": 61,
+      "overall": 90
+    },
+    "rarity": "diamond"
+  },
+  {
+    "name": "Ignacio Basterrechea",
+    "positions": [
+      "Trq",
+      "Ad",
+      "Pc"
+    ],
+    "dateOfBirth": "2009-04-27",
+    "height": 186,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2028/29",
+    "age": 19,
+    "seasonStats": {
+      "appearances": 28,
+      "goals": 13,
+      "assists": 9,
+      "avgRating": 7.16,
+      "avgFantaRating": 8.87
+    },
+    "ratings": {
+      "mental": 77,
+      "physical": 88,
+      "technical": 83,
+      "shooting": 95,
+      "defence": 60,
+      "overall": 89
+    },
+    "rarity": "diamond"
+  },
+  {
+    "name": "Ignacio Basterrechea",
+    "positions": [
+      "Trq",
+      "Ad",
+      "Pc"
+    ],
+    "dateOfBirth": "2009-04-27",
+    "height": 186,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2027/28",
+    "age": 18,
+    "seasonStats": {
+      "appearances": 32,
+      "goals": 12,
+      "assists": 7,
+      "avgRating": 7.03,
+      "avgFantaRating": 8.37
+    },
+    "ratings": {
+      "mental": 76,
+      "physical": 87,
+      "technical": 82,
+      "shooting": 94,
+      "defence": 59,
+      "overall": 88
+    },
+    "rarity": "diamond"
+  },
+  {
+    "name": "Ignacio Basterrechea",
+    "positions": [
+      "Trq",
+      "Ad",
+      "Pc"
+    ],
+    "dateOfBirth": "2009-04-27",
+    "height": 186,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2029/30",
+    "age": 20,
+    "seasonStats": {
+      "appearances": 26,
+      "goals": 9,
+      "assists": 9,
+      "avgRating": 6.97,
+      "avgFantaRating": 8.35
+    },
+    "ratings": {
+      "mental": 74,
+      "physical": 85,
+      "technical": 80,
+      "shooting": 92,
+      "defence": 57,
+      "overall": 86
+    },
+    "rarity": "diamond"
+  },
+  {
+    "name": "Johannes Pleuler",
+    "positions": [
+      "Trq",
+      "Ad"
+    ],
+    "dateOfBirth": "2002-08-02",
+    "height": 185,
+    "team": "Trento",
+    "bonusCards": [],
+    "season": "2020/21",
+    "age": 18,
+    "seasonStats": {
+      "appearances": 19,
+      "goals": 6,
+      "assists": 3,
+      "avgRating": 7.08,
+      "avgFantaRating": 8.19
+    },
+    "ratings": {
+      "mental": 57,
+      "physical": 73,
+      "technical": 68,
+      "shooting": 56,
+      "defence": 47,
+      "overall": 64
+    },
+    "rarity": "bronze"
+  },
+  {
+    "name": "Johannes Pleuler",
+    "positions": [
+      "Trq",
+      "Ad"
+    ],
+    "dateOfBirth": "2002-08-02",
+    "height": 185,
+    "team": "Trento",
+    "bonusCards": [],
+    "season": "2021/22",
+    "age": 19,
+    "seasonStats": {
+      "appearances": 32,
+      "goals": 9,
+      "assists": 1,
+      "avgRating": 6.88,
+      "avgFantaRating": 7.75
+    },
+    "ratings": {
+      "mental": 55,
+      "physical": 71,
+      "technical": 66,
+      "shooting": 54,
+      "defence": 45,
+      "overall": 62
+    },
+    "rarity": "bronze"
+  },
+  {
+    "name": "Jorge Cabarcas",
+    "positions": [
+      "Dd",
+      "Dc"
+    ],
+    "dateOfBirth": "2008-11-18",
+    "height": 185,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2030/31",
+    "age": 22,
+    "seasonStats": {
+      "appearances": 30,
+      "goals": 1,
+      "assists": 2,
+      "avgRating": 7.31,
+      "avgFantaRating": 7.48
+    },
+    "ratings": {
+      "mental": 79,
+      "physical": 87,
+      "technical": 42,
+      "shooting": 42,
+      "defence": 93,
+      "overall": 84
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Jorge Cabarcas",
+    "positions": [
+      "Dd",
+      "Dc"
+    ],
+    "dateOfBirth": "2008-11-18",
+    "height": 185,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2028/29",
+    "age": 20,
+    "seasonStats": {
+      "appearances": 25,
+      "goals": 1,
+      "assists": 0,
+      "avgRating": 7.22,
+      "avgFantaRating": 7.34
+    },
+    "ratings": {
+      "mental": 78,
+      "physical": 86,
+      "technical": 41,
+      "shooting": 41,
+      "defence": 92,
+      "overall": 83
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Jorge Cabarcas",
+    "positions": [
+      "Dd",
+      "Dc"
+    ],
+    "dateOfBirth": "2008-11-18",
+    "height": 185,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2027/28",
+    "age": 19,
+    "seasonStats": {
+      "appearances": 25,
+      "goals": 1,
+      "assists": 1,
+      "avgRating": 7.16,
+      "avgFantaRating": 7.32
+    },
+    "ratings": {
+      "mental": 77,
+      "physical": 85,
+      "technical": 40,
+      "shooting": 40,
+      "defence": 91,
+      "overall": 82
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Jorge Cabarcas",
+    "positions": [
+      "Dd",
+      "Dc"
+    ],
+    "dateOfBirth": "2008-11-18",
+    "height": 185,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2029/30",
+    "age": 21,
+    "seasonStats": {
+      "appearances": 28,
+      "goals": 0,
+      "assists": 1,
+      "avgRating": 7.25,
+      "avgFantaRating": 7.29
+    },
+    "ratings": {
+      "mental": 75,
+      "physical": 83,
+      "technical": 38,
+      "shooting": 38,
+      "defence": 89,
+      "overall": 80
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Josep Barco",
+    "positions": [
+      "Ad",
+      "Pc"
+    ],
+    "dateOfBirth": "2002-03-29",
+    "height": 184,
+    "team": "Trento",
+    "bonusCards": [],
+    "season": "2022/23",
+    "age": 20,
+    "seasonStats": {
+      "appearances": 38,
+      "goals": 21,
+      "assists": 8,
+      "avgRating": 7.25,
+      "avgFantaRating": 9.12
+    },
+    "ratings": {
+      "mental": 63,
+      "physical": 82,
+      "technical": 47,
+      "shooting": 51,
+      "defence": 42,
+      "overall": 61
+    },
+    "rarity": "bronze"
+  },
+  {
+    "name": "Josep Barco",
+    "positions": [
+      "Ad",
+      "Pc"
+    ],
+    "dateOfBirth": "2002-03-29",
+    "height": 184,
+    "team": "Trento",
+    "bonusCards": [],
+    "season": "2021/22",
+    "age": 19,
+    "seasonStats": {
+      "appearances": 33,
+      "goals": 6,
+      "assists": 2,
+      "avgRating": 6.72,
+      "avgFantaRating": 7.33
+    },
+    "ratings": {
+      "mental": 61,
+      "physical": 80,
+      "technical": 45,
+      "shooting": 49,
+      "defence": 40,
+      "overall": 59
+    },
+    "rarity": "bronze"
+  },
+  {
+    "name": "Josip Sutalo",
+    "positions": [
+      "Dd",
+      "Ds"
+    ],
+    "dateOfBirth": "2010-11-24",
+    "height": 182,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2027/28",
+    "age": 17,
+    "seasonStats": {
+      "appearances": 6,
+      "goals": 0,
+      "assists": 2,
+      "avgRating": 7.17,
+      "avgFantaRating": 7.5
+    },
+    "ratings": {
+      "mental": 79,
+      "physical": 80,
+      "technical": 57,
+      "shooting": 42,
+      "defence": 76,
+      "overall": 73
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Josip Sutalo",
+    "positions": [
+      "Dd",
+      "Ds"
+    ],
+    "dateOfBirth": "2010-11-24",
+    "height": 182,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2030/31",
+    "age": 20,
+    "seasonStats": {
+      "appearances": 24,
+      "goals": 0,
+      "assists": 4,
+      "avgRating": 7.28,
+      "avgFantaRating": 7.45
+    },
+    "ratings": {
+      "mental": 78,
+      "physical": 79,
+      "technical": 56,
+      "shooting": 41,
+      "defence": 75,
+      "overall": 72
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Josip Sutalo",
+    "positions": [
+      "Dd",
+      "Ds"
+    ],
+    "dateOfBirth": "2010-11-24",
+    "height": 182,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2029/30",
+    "age": 19,
+    "seasonStats": {
+      "appearances": 25,
+      "goals": 0,
+      "assists": 3,
+      "avgRating": 7.04,
+      "avgFantaRating": 7.16
+    },
+    "ratings": {
+      "mental": 77,
+      "physical": 78,
+      "technical": 55,
+      "shooting": 40,
+      "defence": 74,
+      "overall": 71
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Josip Sutalo",
+    "positions": [
+      "Dd",
+      "Ds"
+    ],
+    "dateOfBirth": "2010-11-24",
+    "height": 182,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2028/29",
+    "age": 18,
+    "seasonStats": {
+      "appearances": 17,
+      "goals": 0,
+      "assists": 0,
+      "avgRating": 7.05,
+      "avgFantaRating": 7.05
+    },
+    "ratings": {
+      "mental": 75,
+      "physical": 76,
+      "technical": 53,
+      "shooting": 38,
+      "defence": 72,
+      "overall": 69
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Josip Tokic",
+    "positions": [
+      "Cc",
+      "Trq"
+    ],
+    "dateOfBirth": "2005-07-18",
+    "height": 176,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2024/25",
+    "age": 19,
+    "seasonStats": {
+      "appearances": 17,
+      "goals": 7,
+      "assists": 7,
+      "avgRating": 7.46,
+      "avgFantaRating": 9.11
+    },
+    "ratings": {
+      "mental": 93,
+      "physical": 78,
+      "technical": 95,
+      "shooting": 79,
+      "defence": 69,
+      "overall": 86
+    },
+    "rarity": "diamond"
+  },
+  {
+    "name": "Josip Tokic",
+    "positions": [
+      "Cc",
+      "Trq"
+    ],
+    "dateOfBirth": "2005-07-18",
+    "height": 176,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2030/31",
+    "age": 25,
+    "seasonStats": {
+      "appearances": 29,
+      "goals": 8,
+      "assists": 9,
+      "avgRating": 7.28,
+      "avgFantaRating": 8.42
+    },
+    "ratings": {
+      "mental": 92,
+      "physical": 77,
+      "technical": 94,
+      "shooting": 78,
+      "defence": 68,
+      "overall": 85
+    },
+    "rarity": "diamond"
+  },
+  {
+    "name": "Josip Tokic",
+    "positions": [
+      "Cc",
+      "Trq"
+    ],
+    "dateOfBirth": "2005-07-18",
+    "height": 176,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2028/29",
+    "age": 23,
+    "seasonStats": {
+      "appearances": 30,
+      "goals": 7,
+      "assists": 8,
+      "avgRating": 7.2,
+      "avgFantaRating": 8.17
+    },
+    "ratings": {
+      "mental": 91,
+      "physical": 76,
+      "technical": 93,
+      "shooting": 77,
+      "defence": 67,
+      "overall": 84
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Josip Tokic",
+    "positions": [
+      "Cc",
+      "Trq"
+    ],
+    "dateOfBirth": "2005-07-18",
+    "height": 176,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2025/26",
+    "age": 20,
+    "seasonStats": {
+      "appearances": 33,
+      "goals": 8,
+      "assists": 7,
+      "avgRating": 7.09,
+      "avgFantaRating": 8.03
+    },
+    "ratings": {
+      "mental": 89,
+      "physical": 74,
+      "technical": 91,
+      "shooting": 75,
+      "defence": 65,
+      "overall": 82
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "José López",
+    "positions": [
+      "Trq",
+      "Ad"
+    ],
+    "dateOfBirth": "2002-09-21",
+    "height": 170,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2021/22",
+    "age": 19,
+    "seasonStats": {
+      "appearances": 15,
+      "goals": 5,
+      "assists": 9,
+      "avgRating": 7.46,
+      "avgFantaRating": 9.06
+    },
+    "ratings": {
+      "mental": 86,
+      "physical": 64,
+      "technical": 84,
+      "shooting": 70,
+      "defence": 62,
+      "overall": 77
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "José López",
+    "positions": [
+      "Trq",
+      "Ad"
+    ],
+    "dateOfBirth": "2002-09-21",
+    "height": 170,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2022/23",
+    "age": 20,
+    "seasonStats": {
+      "appearances": 27,
+      "goals": 9,
+      "assists": 10,
+      "avgRating": 7.27,
+      "avgFantaRating": 8.64
+    },
+    "ratings": {
+      "mental": 85,
+      "physical": 63,
+      "technical": 83,
+      "shooting": 69,
+      "defence": 61,
+      "overall": 76
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "José López",
+    "positions": [
+      "Trq",
+      "Ad"
+    ],
+    "dateOfBirth": "2002-09-21",
+    "height": 170,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2023/24",
+    "age": 21,
+    "seasonStats": {
+      "appearances": 31,
+      "goals": 10,
+      "assists": 9,
+      "avgRating": 7.21,
+      "avgFantaRating": 8.47
+    },
+    "ratings": {
+      "mental": 84,
+      "physical": 62,
+      "technical": 82,
+      "shooting": 68,
+      "defence": 60,
+      "overall": 75
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "José López",
+    "positions": [
+      "Trq",
+      "Ad"
+    ],
+    "dateOfBirth": "2002-09-21",
+    "height": 170,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2025/26",
+    "age": 23,
+    "seasonStats": {
+      "appearances": 31,
+      "goals": 11,
+      "assists": 4,
+      "avgRating": 7.07,
+      "avgFantaRating": 8.26
+    },
+    "ratings": {
+      "mental": 82,
+      "physical": 60,
+      "technical": 80,
+      "shooting": 66,
+      "defence": 58,
+      "overall": 73
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Jovan Rankovic",
+    "positions": [
+      "Pc"
+    ],
+    "dateOfBirth": "2004-05-30",
+    "height": 183,
+    "team": "Trento",
+    "bonusCards": [],
+    "season": "2022/23",
+    "age": 18,
+    "seasonStats": {
+      "appearances": 15,
+      "goals": 8,
+      "assists": 1,
+      "avgRating": 7.07,
+      "avgFantaRating": 8.74
+    },
+    "ratings": {
+      "mental": 78,
+      "physical": 67,
+      "technical": 57,
+      "shooting": 62,
+      "defence": 46,
+      "overall": 65
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Jovan Rankovic",
+    "positions": [
+      "Pc"
+    ],
+    "dateOfBirth": "2004-05-30",
+    "height": 183,
+    "team": "Trento",
+    "bonusCards": [],
+    "season": "2022/23",
+    "age": 18,
+    "seasonStats": {
+      "appearances": 18,
+      "goals": 6,
+      "assists": 2,
+      "avgRating": 6.78,
+      "avgFantaRating": 7.89
+    },
+    "ratings": {
+      "mental": 76,
+      "physical": 65,
+      "technical": 55,
+      "shooting": 60,
+      "defence": 44,
+      "overall": 63
+    },
+    "rarity": "bronze"
+  },
+  {
+    "name": "Karsten Engels",
+    "positions": [
+      "Cc",
+      "Trq",
+      "Pc"
+    ],
+    "dateOfBirth": "2002-03-23",
+    "height": 182,
+    "team": "Schalke 04",
+    "bonusCards": [
+      {
+        "type": "nightmareFuel",
+        "season": "2020/21"
+      }
+    ],
+    "season": "2020/21",
+    "age": 18,
+    "seasonStats": {
+      "appearances": 7,
+      "goals": 6,
+      "assists": 0,
+      "avgRating": 7.39,
+      "avgFantaRating": 9.96
+    },
+    "ratings": {
+      "mental": 96,
+      "physical": 80,
+      "technical": 92,
+      "shooting": 86,
+      "defence": 66,
+      "overall": 87
+    },
+    "rarity": "diamond"
+  },
+  {
+    "name": "Koen Deceuninck",
+    "positions": [
+      "Dc",
+      "M"
+    ],
+    "dateOfBirth": "2003-07-16",
+    "height": 183,
+    "team": "Trento",
+    "bonusCards": [],
+    "season": "2022/23",
+    "age": 19,
+    "seasonStats": {
+      "appearances": 30,
+      "goals": 0,
+      "assists": 1,
+      "avgRating": 7.08,
+      "avgFantaRating": 7.11
+    },
+    "ratings": {
+      "mental": 73,
+      "physical": 67,
+      "technical": 42,
+      "shooting": 42,
+      "defence": 82,
+      "overall": 74
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Koen Deceuninck",
+    "positions": [
+      "Dc",
+      "M"
+    ],
+    "dateOfBirth": "2003-07-16",
+    "height": 183,
+    "team": "Trento",
+    "bonusCards": [],
+    "season": "2021/22",
+    "age": 18,
+    "seasonStats": {
+      "appearances": 30,
+      "goals": 0,
+      "assists": 0,
+      "avgRating": 6.84,
+      "avgFantaRating": 6.84
+    },
+    "ratings": {
+      "mental": 71,
+      "physical": 65,
+      "technical": 40,
+      "shooting": 40,
+      "defence": 80,
+      "overall": 72
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Lucas Torreira",
+    "positions": [
+      "Dc",
+      "M",
+      "Cc"
+    ],
+    "dateOfBirth": "1996-02-11",
+    "height": 167,
+    "team": "Freiburg",
+    "bonusCards": [
+      {
+        "type": "everlastingVeteran",
+        "season": "2028/29"
+      }
+    ],
+    "season": "2028/29",
+    "age": 32,
+    "seasonStats": {
+      "appearances": 12,
+      "goals": 0,
+      "assists": 3,
+      "avgRating": 6.9,
+      "avgFantaRating": 7.15
+    },
+    "ratings": {
+      "mental": 90,
+      "physical": 44,
+      "technical": 68,
+      "shooting": 51,
+      "defence": 74,
+      "overall": 70
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Lucas Torreira",
+    "positions": [
+      "Dc",
+      "M",
+      "Cc"
+    ],
+    "dateOfBirth": "1996-02-11",
+    "height": 167,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2027/28",
+    "age": 31,
+    "seasonStats": {
+      "appearances": 20,
+      "goals": 1,
+      "assists": 0,
+      "avgRating": 6.86,
+      "avgFantaRating": 7.01
+    },
+    "ratings": {
+      "mental": 88,
+      "physical": 42,
+      "technical": 66,
+      "shooting": 49,
+      "defence": 72,
+      "overall": 68
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Marius Wegner",
+    "positions": [
+      "Cc",
+      "Trq",
+      "Pc"
+    ],
+    "dateOfBirth": "2009-11-04",
+    "height": 168,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2029/30",
+    "age": 20,
+    "seasonStats": {
+      "appearances": 15,
+      "goals": 3,
+      "assists": 5,
+      "avgRating": 7.35,
+      "avgFantaRating": 8.28
+    },
+    "ratings": {
+      "mental": 94,
+      "physical": 87,
+      "technical": 95,
+      "shooting": 84,
+      "defence": 66,
+      "overall": 88
+    },
+    "rarity": "diamond"
+  },
+  {
+    "name": "Marius Wegner",
+    "positions": [
+      "Cc",
+      "Trq",
+      "Pc"
+    ],
+    "dateOfBirth": "2009-11-04",
+    "height": 168,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2030/31",
+    "age": 21,
+    "seasonStats": {
+      "appearances": 33,
+      "goals": 6,
+      "assists": 4,
+      "avgRating": 7.09,
+      "avgFantaRating": 7.76
+    },
+    "ratings": {
+      "mental": 92,
+      "physical": 85,
+      "technical": 93,
+      "shooting": 82,
+      "defence": 64,
+      "overall": 86
+    },
+    "rarity": "diamond"
+  },
+  {
+    "name": "Maurizio Notari",
+    "positions": [
+      "Trq",
+      "Pc"
+    ],
+    "dateOfBirth": "2002-03-13",
+    "height": 181,
+    "team": "Trento",
+    "bonusCards": [
+      {
+        "type": "hattrickHero",
+        "season": "2018/19"
+      }
+    ],
+    "season": "2018/19",
+    "age": 16,
+    "seasonStats": {
+      "appearances": 34,
+      "goals": 25,
+      "assists": 9,
+      "avgRating": 7.36,
+      "avgFantaRating": 9.83
+    },
+    "ratings": {
+      "mental": 82,
+      "physical": 80,
+      "technical": 67,
+      "shooting": 69,
+      "defence": 57,
+      "overall": 74
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Maurizio Notari",
+    "positions": [
+      "Trq",
+      "Pc"
+    ],
+    "dateOfBirth": "2002-03-13",
+    "height": 181,
+    "team": "Trento",
+    "bonusCards": [],
+    "season": "2019/20",
+    "age": 17,
+    "seasonStats": {
+      "appearances": 37,
+      "goals": 20,
+      "assists": 4,
+      "avgRating": 7.01,
+      "avgFantaRating": 8.74
+    },
+    "ratings": {
+      "mental": 80,
+      "physical": 78,
+      "technical": 65,
+      "shooting": 67,
+      "defence": 55,
+      "overall": 72
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Maxence Maillard",
+    "positions": [
+      "Pc"
+    ],
+    "dateOfBirth": "2003-10-26",
+    "height": 180,
+    "team": "Freiburg",
+    "bonusCards": [
+      {
+        "type": "hattrickHero",
+        "season": "2028/29",
+        "description": "There are 4 Maxence Maillards doing a coordinated celebration, in a Europa League stadium"
+      }
+    ],
+    "season": "2028/29",
+    "age": 25,
+    "seasonStats": {
+      "appearances": 31,
+      "goals": 24,
+      "assists": 6,
+      "avgRating": 7.67,
+      "avgFantaRating": 10.19
+    },
+    "ratings": {
+      "mental": 79,
+      "physical": 89,
+      "technical": 77,
+      "shooting": 83,
+      "defence": 53,
+      "overall": 83
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Maxence Maillard",
+    "positions": [
+      "Pc"
+    ],
+    "dateOfBirth": "2003-10-26",
+    "height": 180,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2030/31",
+    "age": 27,
+    "seasonStats": {
+      "appearances": 32,
+      "goals": 17,
+      "assists": 6,
+      "avgRating": 7.19,
+      "avgFantaRating": 8.97
+    },
+    "ratings": {
+      "mental": 78,
+      "physical": 88,
+      "technical": 76,
+      "shooting": 82,
+      "defence": 52,
+      "overall": 82
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Maxence Maillard",
+    "positions": [
+      "Pc"
+    ],
+    "dateOfBirth": "2003-10-26",
+    "height": 180,
+    "team": "Freiburg",
+    "bonusCards": [
+      {
+        "type": "hattrickHero",
+        "season": "2029/30"
+      }
+    ],
+    "season": "2029/30",
+    "age": 26,
+    "seasonStats": {
+      "appearances": 26,
+      "goals": 10,
+      "assists": 7,
+      "avgRating": 7.14,
+      "avgFantaRating": 8.56
+    },
+    "ratings": {
+      "mental": 77,
+      "physical": 87,
+      "technical": 75,
+      "shooting": 81,
+      "defence": 51,
+      "overall": 81
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Maxence Maillard",
+    "positions": [
+      "Pc"
+    ],
+    "dateOfBirth": "2003-10-26",
+    "height": 180,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2026/27",
+    "age": 23,
+    "seasonStats": {
+      "appearances": 25,
+      "goals": 10,
+      "assists": 4,
+      "avgRating": 7.03,
+      "avgFantaRating": 8.39
+    },
+    "ratings": {
+      "mental": 75,
+      "physical": 85,
+      "technical": 73,
+      "shooting": 79,
+      "defence": 49,
+      "overall": 79
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Mehdi Benkouider",
+    "positions": [
+      "Dd",
+      "Ds"
+    ],
+    "dateOfBirth": "2007-06-14",
+    "height": 186,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2028/29",
+    "age": 21,
+    "seasonStats": {
+      "appearances": 12,
+      "goals": 0,
+      "assists": 2,
+      "avgRating": 7.61,
+      "avgFantaRating": 7.78
+    },
+    "ratings": {
+      "mental": 98,
+      "physical": 95,
+      "technical": 71,
+      "shooting": 53,
+      "defence": 85,
+      "overall": 86
+    },
+    "rarity": "diamond"
+  },
+  {
+    "name": "Mehdi Benkouider",
+    "positions": [
+      "Dd",
+      "Ds"
+    ],
+    "dateOfBirth": "2007-06-14",
+    "height": 186,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2029/30",
+    "age": 22,
+    "seasonStats": {
+      "appearances": 22,
+      "goals": 2,
+      "assists": 2,
+      "avgRating": 7.23,
+      "avgFantaRating": 7.59
+    },
+    "ratings": {
+      "mental": 96,
+      "physical": 93,
+      "technical": 69,
+      "shooting": 51,
+      "defence": 83,
+      "overall": 84
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Mehdi Benkouider",
+    "positions": [
+      "Dd",
+      "Ds"
+    ],
+    "dateOfBirth": "2007-06-14",
+    "height": 186,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2030/31",
+    "age": 23,
+    "seasonStats": {
+      "appearances": 23,
+      "goals": 0,
+      "assists": 0,
+      "avgRating": 7.23,
+      "avgFantaRating": 7.23
+    },
+    "ratings": {
+      "mental": 94,
+      "physical": 91,
+      "technical": 67,
+      "shooting": 49,
+      "defence": 81,
+      "overall": 82
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Michael Kalala",
+    "positions": [
+      "Ad",
+      "Pc"
+    ],
+    "dateOfBirth": "2001-11-15",
+    "height": 176,
+    "team": "Borussia Dortmund",
+    "bonusCards": [
+      {
+        "type": "nightmareFuel",
+        "season": "2025/26"
+      }
+    ],
+    "season": "2025/26",
+    "age": 24,
+    "seasonStats": {
+      "appearances": 30,
+      "goals": 31,
+      "assists": 10,
+      "avgRating": 7.86,
+      "avgFantaRating": 11.29
+    },
+    "ratings": {
+      "mental": 100,
+      "physical": 92,
+      "technical": 75,
+      "shooting": 85,
+      "defence": 65,
+      "overall": 88
+    },
+    "rarity": "diamond"
+  },
+  {
+    "name": "Miguel Candela",
+    "positions": [
+      "Ds"
+    ],
+    "dateOfBirth": "1999-06-23",
+    "height": 191,
+    "team": "Trento",
+    "bonusCards": [],
+    "season": "2022/23",
+    "age": 23,
+    "seasonStats": {
+      "appearances": 21,
+      "goals": 0,
+      "assists": 1,
+      "avgRating": 7.36,
+      "avgFantaRating": 7.41
+    },
+    "ratings": {
+      "mental": 60,
+      "physical": 88,
+      "technical": 42,
+      "shooting": 42,
+      "defence": 79,
+      "overall": 71
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Miguel Candela",
+    "positions": [
+      "Ds"
+    ],
+    "dateOfBirth": "1999-06-23",
+    "height": 191,
+    "team": "Trento",
+    "bonusCards": [],
+    "season": "2021/22",
+    "age": 22,
+    "seasonStats": {
+      "appearances": 16,
+      "goals": 0,
+      "assists": 1,
+      "avgRating": 6.88,
+      "avgFantaRating": 6.94
+    },
+    "ratings": {
+      "mental": 58,
+      "physical": 86,
+      "technical": 40,
+      "shooting": 40,
+      "defence": 77,
+      "overall": 69
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Miguel Rodrigues",
+    "positions": [
+      "As",
+      "Ad"
+    ],
+    "dateOfBirth": "2001-12-07",
+    "height": 159,
+    "team": "Trento",
+    "bonusCards": [
+      {
+        "type": "memeMaster",
+        "season": "2022/23",
+        "description": "Show how comically little he his, dribbling under the legs of one of his opponents, who's wearing a Reggina shirt"
+      }
+    ],
+    "season": "2022/23",
+    "age": 21,
+    "seasonStats": {
+      "appearances": 31,
+      "goals": 10,
+      "assists": 5,
+      "avgRating": 7.02,
+      "avgFantaRating": 8.15
+    },
+    "ratings": {
+      "mental": 68,
+      "physical": 64,
+      "technical": 66,
+      "shooting": 46,
+      "defence": 46,
+      "overall": 60
+    },
+    "rarity": "bronze"
+  },
+  {
+    "name": "Miguel Rodrigues",
+    "positions": [
+      "As",
+      "Ad"
+    ],
+    "dateOfBirth": "2001-12-07",
+    "height": 159,
+    "team": "Trento",
+    "bonusCards": [],
+    "season": "2019/20",
+    "age": 18,
+    "seasonStats": {
+      "appearances": 34,
+      "goals": 5,
+      "assists": 4,
+      "avgRating": 6.9,
+      "avgFantaRating": 7.46
+    },
+    "ratings": {
+      "mental": 66,
+      "physical": 62,
+      "technical": 64,
+      "shooting": 44,
+      "defence": 44,
+      "overall": 58
+    },
+    "rarity": "bronze"
+  },
+  {
+    "name": "Mirko Rocic",
+    "positions": [
+      "M",
+      "Cc"
+    ],
+    "dateOfBirth": "2002-06-01",
+    "height": 170,
+    "team": "Trento",
+    "bonusCards": [],
+    "season": "2022/23",
+    "age": 20,
+    "seasonStats": {
+      "appearances": 20,
+      "goals": 3,
+      "assists": 1,
+      "avgRating": 6.91,
+      "avgFantaRating": 7.41
+    },
+    "ratings": {
+      "mental": 71,
+      "physical": 58,
+      "technical": 48,
+      "shooting": 42,
+      "defence": 73,
+      "overall": 62
+    },
+    "rarity": "bronze"
+  },
+  {
+    "name": "Mirko Rocic",
+    "positions": [
+      "M",
+      "Cc"
+    ],
+    "dateOfBirth": "2002-06-01",
+    "height": 170,
+    "team": "Trento",
+    "bonusCards": [],
+    "season": "2020/21",
+    "age": 18,
+    "seasonStats": {
+      "appearances": 31,
+      "goals": 1,
+      "assists": 0,
+      "avgRating": 6.88,
+      "avgFantaRating": 6.98
+    },
+    "ratings": {
+      "mental": 69,
+      "physical": 56,
+      "technical": 46,
+      "shooting": 40,
+      "defence": 71,
+      "overall": 60
+    },
+    "rarity": "bronze"
+  },
+  {
+    "name": "Mohammed Njoku",
+    "positions": [
+      "Cc",
+      "Trq",
+      "Ad"
+    ],
+    "dateOfBirth": "2009-01-17",
+    "height": 162,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2028/29",
+    "age": 20,
+    "seasonStats": {
+      "appearances": 18,
+      "goals": 1,
+      "assists": 3,
+      "avgRating": 7.13,
+      "avgFantaRating": 7.46
+    },
+    "ratings": {
+      "mental": 77,
+      "physical": 79,
+      "technical": 84,
+      "shooting": 66,
+      "defence": 65,
+      "overall": 77
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Mohammed Njoku",
+    "positions": [
+      "Cc",
+      "Trq",
+      "Ad"
+    ],
+    "dateOfBirth": "2009-01-17",
+    "height": 162,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2029/30",
+    "age": 21,
+    "seasonStats": {
+      "appearances": 28,
+      "goals": 2,
+      "assists": 2,
+      "avgRating": 6.94,
+      "avgFantaRating": 7.23
+    },
+    "ratings": {
+      "mental": 76,
+      "physical": 78,
+      "technical": 83,
+      "shooting": 65,
+      "defence": 64,
+      "overall": 76
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Mohammed Njoku",
+    "positions": [
+      "Cc",
+      "Trq",
+      "Ad"
+    ],
+    "dateOfBirth": "2009-01-17",
+    "height": 162,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2030/31",
+    "age": 22,
+    "seasonStats": {
+      "appearances": 18,
+      "goals": 1,
+      "assists": 0,
+      "avgRating": 6.93,
+      "avgFantaRating": 7.1
+    },
+    "ratings": {
+      "mental": 75,
+      "physical": 77,
+      "technical": 82,
+      "shooting": 64,
+      "defence": 63,
+      "overall": 75
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Mohammed Njoku",
+    "positions": [
+      "Cc",
+      "Trq",
+      "Ad"
+    ],
+    "dateOfBirth": "2009-01-17",
+    "height": 162,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2027/28",
+    "age": 19,
+    "seasonStats": {
+      "appearances": 21,
+      "goals": 0,
+      "assists": 1,
+      "avgRating": 6.75,
+      "avgFantaRating": 6.8
+    },
+    "ratings": {
+      "mental": 73,
+      "physical": 75,
+      "technical": 80,
+      "shooting": 62,
+      "defence": 61,
+      "overall": 73
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Moses Tetteh",
+    "positions": [
+      "Trq",
+      "As",
+      "Pc"
+    ],
+    "dateOfBirth": "2002-06-08",
+    "height": 184,
+    "team": "Borussia Dortmund",
+    "bonusCards": [
+      {
+        "type": "memeMaster",
+        "season": "2019/20",
+        "description": "Give him a massive chest"
+      }
+    ],
+    "season": "2019/20",
+    "age": 17,
+    "seasonStats": {
+      "appearances": 13,
+      "goals": 9,
+      "assists": 3,
+      "avgRating": 7.31,
+      "avgFantaRating": 9.62
+    },
+    "ratings": {
+      "mental": 74,
+      "physical": 83,
+      "technical": 63,
+      "shooting": 70,
+      "defence": 54,
+      "overall": 73
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Nick Clarence",
+    "positions": [
+      "As",
+      "Pc"
+    ],
+    "dateOfBirth": "2012-05-05",
+    "height": 185,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2030/31",
+    "age": 18,
+    "seasonStats": {
+      "appearances": 21,
+      "goals": 10,
+      "assists": 7,
+      "avgRating": 7.19,
+      "avgFantaRating": 8.95
+    },
+    "ratings": {
+      "mental": 68,
+      "physical": 77,
+      "technical": 69,
+      "shooting": 73,
+      "defence": 59,
+      "overall": 73
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Nick Clarence",
+    "positions": [
+      "As",
+      "Pc"
+    ],
+    "dateOfBirth": "2012-05-05",
+    "height": 185,
+    "team": "Freiburg",
+    "bonusCards": [
+      {
+        "type": "rookie",
+        "season": "2027/28"
+      }      
+    ],
+    "season": "2027/28",
+    "age": 15,
+    "seasonStats": {
+      "appearances": 12,
+      "goals": 5,
+      "assists": 5,
+      "avgRating": 7.28,
+      "avgFantaRating": 8.95
+    },
+    "ratings": {
+      "mental": 67,
+      "physical": 76,
+      "technical": 68,
+      "shooting": 72,
+      "defence": 58,
+      "overall": 72
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Nick Clarence",
+    "positions": [
+      "As",
+      "Pc"
+    ],
+    "dateOfBirth": "2012-05-05",
+    "height": 185,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2029/30",
+    "age": 17,
+    "seasonStats": {
+      "appearances": 18,
+      "goals": 8,
+      "assists": 7,
+      "avgRating": 7.11,
+      "avgFantaRating": 8.83
+    },
+    "ratings": {
+      "mental": 66,
+      "physical": 75,
+      "technical": 67,
+      "shooting": 71,
+      "defence": 57,
+      "overall": 71
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Nick Clarence",
+    "positions": [
+      "As",
+      "Pc"
+    ],
+    "dateOfBirth": "2012-05-05",
+    "height": 185,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2026/27",
+    "age": 14,
+    "seasonStats": {
+      "appearances": 0,
+      "goals": 0,
+      "assists": 0,
+      "avgRating": null,
+      "avgFantaRating": null
+    },
+    "ratings": {
+      "mental": 64,
+      "physical": 73,
+      "technical": 65,
+      "shooting": 69,
+      "defence": 55,
+      "overall": 69
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Ottavio Pezzini",
+    "positions": [
+      "Dd",
+      "Dc"
+    ],
+    "dateOfBirth": "2000-12-14",
+    "height": 180,
+    "team": "Trento",
+    "bonusCards": [],
+    "season": "2022/23",
+    "age": 22,
+    "seasonStats": {
+      "appearances": 27,
+      "goals": 1,
+      "assists": 2,
+      "avgRating": 7.09,
+      "avgFantaRating": 7.28
+    },
+    "ratings": {
+      "mental": 66,
+      "physical": 76,
+      "technical": 42,
+      "shooting": 42,
+      "defence": 71,
+      "overall": 68
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Ottavio Pezzini",
+    "positions": [
+      "Dd",
+      "Dc"
+    ],
+    "dateOfBirth": "2000-12-14",
+    "height": 180,
+    "team": "Trento",
+    "bonusCards": [],
+    "season": "2021/22",
+    "age": 21,
+    "seasonStats": {
+      "appearances": 29,
+      "goals": 0,
+      "assists": 1,
+      "avgRating": 6.98,
+      "avgFantaRating": 7.01
+    },
+    "ratings": {
+      "mental": 64,
+      "physical": 74,
+      "technical": 40,
+      "shooting": 40,
+      "defence": 69,
+      "overall": 66
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Ousmane Dembélé",
+    "positions": [
+      "Trq",
+      "As",
+      "Ad"
+    ],
+    "dateOfBirth": "1997-05-15",
+    "height": 179,
+    "team": "Bayern Munchen",
+    "bonusCards": [
+      {
+        "type": "nightmareFuel",
+        "season": "2023/24"
+      }
+    ],
+    "season": "2023/24",
+    "age": 26,
+    "seasonStats": {
+      "appearances": 29,
+      "goals": 16,
+      "assists": 17,
+      "avgRating": 7.95,
+      "avgFantaRating": 10.19
+    },
+    "ratings": {
+      "mental": 66,
+      "physical": 89,
+      "technical": 94,
+      "shooting": 83,
+      "defence": 46,
+      "overall": 83
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Pablo Miranda",
+    "positions": [
+      "Cc",
+      "Trq",
+      "Pc"
+    ],
+    "dateOfBirth": "2003-12-16",
+    "height": 165,
+    "team": "Uruguay",
+    "bonusCards": [],
+    "season": "2022/23",
+    "age": 19,
+    "seasonStats": {
+      "appearances": 11,
+      "goals": 12,
+      "assists": 3,
+      "avgRating": 7.74,
+      "avgFantaRating": 11.29
+    },
+    "ratings": {
+      "mental": 87,
+      "physical": 77,
+      "technical": 78,
+      "shooting": 71,
+      "defence": 66,
+      "overall": 77
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Philipp Mayer",
+    "positions": [
+      "Dd",
+      "Ds",
+      "Ad"
+    ],
+    "dateOfBirth": "2006-03-30",
+    "height": 178,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2027/28",
+    "age": 21,
+    "seasonStats": {
+      "appearances": 26,
+      "goals": 1,
+      "assists": 2,
+      "avgRating": 7.02,
+      "avgFantaRating": 7.21
+    },
+    "ratings": {
+      "mental": 72,
+      "physical": 79,
+      "technical": 67,
+      "shooting": 62,
+      "defence": 83,
+      "overall": 76
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Philipp Mayer",
+    "positions": [
+      "Dd",
+      "Ds",
+      "Ad"
+    ],
+    "dateOfBirth": "2006-03-30",
+    "height": 178,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2028/29",
+    "age": 22,
+    "seasonStats": {
+      "appearances": 22,
+      "goals": 0,
+      "assists": 2,
+      "avgRating": 7.1,
+      "avgFantaRating": 7.19
+    },
+    "ratings": {
+      "mental": 71,
+      "physical": 78,
+      "technical": 66,
+      "shooting": 61,
+      "defence": 82,
+      "overall": 75
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Philipp Mayer",
+    "positions": [
+      "Dd",
+      "Ds",
+      "Ad"
+    ],
+    "dateOfBirth": "2006-03-30",
+    "height": 178,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2025/26",
+    "age": 19,
+    "seasonStats": {
+      "appearances": 30,
+      "goals": 0,
+      "assists": 3,
+      "avgRating": 7.06,
+      "avgFantaRating": 7.16
+    },
+    "ratings": {
+      "mental": 70,
+      "physical": 77,
+      "technical": 65,
+      "shooting": 60,
+      "defence": 81,
+      "overall": 74
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Philipp Mayer",
+    "positions": [
+      "Dd",
+      "Ds",
+      "Ad"
+    ],
+    "dateOfBirth": "2006-03-30",
+    "height": 178,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2029/30",
+    "age": 23,
+    "seasonStats": {
+      "appearances": 17,
+      "goals": 0,
+      "assists": 0,
+      "avgRating": 7.15,
+      "avgFantaRating": 7.15
+    },
+    "ratings": {
+      "mental": 68,
+      "physical": 75,
+      "technical": 63,
+      "shooting": 58,
+      "defence": 79,
+      "overall": 72
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Roberto Muñoz",
+    "positions": [
+      "M",
+      "Cc"
+    ],
+    "dateOfBirth": "2001-12-03",
+    "height": 178,
+    "team": "Trento",
+    "bonusCards": [],
+    "season": "2022/23",
+    "age": 21,
+    "seasonStats": {
+      "appearances": 21,
+      "goals": 0,
+      "assists": 0,
+      "avgRating": 6.88,
+      "avgFantaRating": 6.88
+    },
+    "ratings": {
+      "mental": 47,
+      "physical": 63,
+      "technical": 57,
+      "shooting": 40,
+      "defence": 65,
+      "overall": 57
+    },
+    "rarity": "bronze"
+  },
+  {
+    "name": "Robin Franken",
+    "positions": [
+      "Por"
+    ],
+    "dateOfBirth": "2002-01-04",
+    "height": 188,
+    "team": "Trento",
+    "bonusCards": [],
+    "season": "2020/21",
+    "age": 19,
+    "seasonStats": {
+      "appearances": 16,
+      "goalsConceded": 9,
+      "cleanSheets": 8,
+      "avgRating": 6.87,
+      "avgFantaRating": 6.81
+    },
+    "ratings": {
+      "mental": 54,
+      "physical": 65,
+      "goalkeeper": 72,
+      "overall": 70
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Robin Franken",
+    "positions": [
+      "Por"
+    ],
+    "dateOfBirth": "2002-01-04",
+    "height": 188,
+    "team": "Trento",
+    "bonusCards": [],
+    "season": "2022/23",
+    "age": 21,
+    "seasonStats": {
+      "appearances": 13,
+      "goalsConceded": 13,
+      "cleanSheets": 5,
+      "avgRating": 6.91,
+      "avgFantaRating": 6.29
+    },
+    "ratings": {
+      "mental": 52,
+      "physical": 63,
+      "goalkeeper": 70,
+      "overall": 68
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Sandro Castellani",
+    "positions": [
+      "Dd",
+      "Dc"
+    ],
+    "dateOfBirth": "2005-12-16",
+    "height": 194,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2030/31",
+    "age": 25,
+    "seasonStats": {
+      "appearances": 20,
+      "goals": 0,
+      "assists": 2,
+      "avgRating": 7.38,
+      "avgFantaRating": 7.48
+    },
+    "ratings": {
+      "mental": 82,
+      "physical": 79,
+      "technical": 42,
+      "shooting": 42,
+      "defence": 86,
+      "overall": 79
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Sandro Castellani",
+    "positions": [
+      "Dd",
+      "Dc"
+    ],
+    "dateOfBirth": "2005-12-16",
+    "height": 194,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2029/30",
+    "age": 24,
+    "seasonStats": {
+      "appearances": 22,
+      "goals": 1,
+      "assists": 1,
+      "avgRating": 7.17,
+      "avgFantaRating": 7.35
+    },
+    "ratings": {
+      "mental": 80,
+      "physical": 77,
+      "technical": 40,
+      "shooting": 40,
+      "defence": 84,
+      "overall": 77
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Sebastian Carluccio",
+    "positions": [
+      "Dd",
+      "Dc",
+      "Ds",
+      "As"
+    ],
+    "dateOfBirth": "2000-09-13",
+    "height": 185,
+    "team": "Freiburg",
+    "bonusCards": [
+      {
+        "type": "memeMaster",
+        "season": "2024/25",
+        "description": "He's in a barber shop, getting his bald haircut. Before that, it used to be long and black. He's proud of getting it shaved."
+      }
+    ],
+    "season": "2024/25",
+    "age": 24,
+    "seasonStats": {
+      "appearances": 23,
+      "goals": 3,
+      "assists": 1,
+      "avgRating": 7.14,
+      "avgFantaRating": 7.57
+    },
+    "ratings": {
+      "mental": 85,
+      "physical": 78,
+      "technical": 55,
+      "shooting": 42,
+      "defence": 77,
+      "overall": 75
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Sebastian Carluccio",
+    "positions": [
+      "Dd",
+      "Dc",
+      "Ds",
+      "As"
+    ],
+    "dateOfBirth": "2000-09-13",
+    "height": 185,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2027/28",
+    "age": 27,
+    "seasonStats": {
+      "appearances": 27,
+      "goals": 1,
+      "assists": 1,
+      "avgRating": 7.06,
+      "avgFantaRating": 7.21
+    },
+    "ratings": {
+      "mental": 84,
+      "physical": 77,
+      "technical": 54,
+      "shooting": 41,
+      "defence": 76,
+      "overall": 74
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Sebastian Carluccio",
+    "positions": [
+      "Dd",
+      "Dc",
+      "Ds",
+      "As"
+    ],
+    "dateOfBirth": "2000-09-13",
+    "height": 185,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2028/29",
+    "age": 28,
+    "seasonStats": {
+      "appearances": 13,
+      "goals": 0,
+      "assists": 1,
+      "avgRating": 7.11,
+      "avgFantaRating": 7.19
+    },
+    "ratings": {
+      "mental": 83,
+      "physical": 76,
+      "technical": 53,
+      "shooting": 40,
+      "defence": 75,
+      "overall": 73
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Sebastian Carluccio",
+    "positions": [
+      "Dd",
+      "Dc",
+      "Ds",
+      "As"
+    ],
+    "dateOfBirth": "2000-09-13",
+    "height": 185,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2025/26",
+    "age": 25,
+    "seasonStats": {
+      "appearances": 30,
+      "goals": 1,
+      "assists": 1,
+      "avgRating": 7.03,
+      "avgFantaRating": 7.16
+    },
+    "ratings": {
+      "mental": 81,
+      "physical": 74,
+      "technical": 51,
+      "shooting": 38,
+      "defence": 73,
+      "overall": 71
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Sebastian Hesselbach",
+    "positions": [
+      "Dd",
+      "Ds"
+    ],
+    "dateOfBirth": "2001-09-11",
+    "height": 190,
+    "team": "Trento",
+    "bonusCards": [],
+    "season": "2022/23",
+    "age": 21,
+    "seasonStats": {
+      "appearances": 27,
+      "goals": 2,
+      "assists": 4,
+      "avgRating": 7.26,
+      "avgFantaRating": 7.63
+    },
+    "ratings": {
+      "mental": 81,
+      "physical": 75,
+      "technical": 49,
+      "shooting": 42,
+      "defence": 71,
+      "overall": 69
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Sebastian Hesselbach",
+    "positions": [
+      "Dd",
+      "Ds"
+    ],
+    "dateOfBirth": "2001-09-11",
+    "height": 190,
+    "team": "Trento",
+    "bonusCards": [],
+    "season": "2021/22",
+    "age": 20,
+    "seasonStats": {
+      "appearances": 21,
+      "goals": 0,
+      "assists": 0,
+      "avgRating": 6.8,
+      "avgFantaRating": 6.8
+    },
+    "ratings": {
+      "mental": 79,
+      "physical": 73,
+      "technical": 47,
+      "shooting": 40,
+      "defence": 69,
+      "overall": 67
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Simone Mazzocchi",
+    "positions": [
+      "Trq",
+      "Pc"
+    ],
+    "dateOfBirth": "1998-08-17",
+    "height": 181,
+    "team": "Reggina",
+    "bonusCards": [],
+    "season": "2019/20",
+    "age": 21,
+    "seasonStats": {
+      "appearances": 38,
+      "goals": 27,
+      "assists": 7,
+      "avgRating": 7.26,
+      "avgFantaRating": 9.58
+    },
+    "ratings": {
+      "mental": 90,
+      "physical": 71,
+      "technical": 61,
+      "shooting": 68,
+      "defence": 58,
+      "overall": 71
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Sinisa Curic",
+    "positions": [
+      "Pc"
+    ],
+    "dateOfBirth": "2009-12-06",
+    "height": 176,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2029/30",
+    "age": 20,
+    "seasonStats": {
+      "appearances": 22,
+      "goals": 9,
+      "assists": 4,
+      "avgRating": 7.03,
+      "avgFantaRating": 8.44
+    },
+    "ratings": {
+      "mental": 74,
+      "physical": 78,
+      "technical": 71,
+      "shooting": 72,
+      "defence": 55,
+      "overall": 74
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Sinisa Curic",
+    "positions": [
+      "Pc"
+    ],
+    "dateOfBirth": "2009-12-06",
+    "height": 176,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2030/31",
+    "age": 21,
+    "seasonStats": {
+      "appearances": 11,
+      "goals": 3,
+      "assists": 4,
+      "avgRating": 6.89,
+      "avgFantaRating": 8.07
+    },
+    "ratings": {
+      "mental": 73,
+      "physical": 77,
+      "technical": 70,
+      "shooting": 71,
+      "defence": 54,
+      "overall": 73
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Sinisa Curic",
+    "positions": [
+      "Pc"
+    ],
+    "dateOfBirth": "2009-12-06",
+    "height": 176,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2027/28",
+    "age": 18,
+    "seasonStats": {
+      "appearances": 17,
+      "goals": 6,
+      "assists": 1,
+      "avgRating": 6.93,
+      "avgFantaRating": 8.05
+    },
+    "ratings": {
+      "mental": 72,
+      "physical": 76,
+      "technical": 69,
+      "shooting": 70,
+      "defence": 53,
+      "overall": 72
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Sinisa Curic",
+    "positions": [
+      "Pc"
+    ],
+    "dateOfBirth": "2009-12-06",
+    "height": 176,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2028/29",
+    "age": 19,
+    "seasonStats": {
+      "appearances": 25,
+      "goals": 7,
+      "assists": 5,
+      "avgRating": 6.92,
+      "avgFantaRating": 7.96
+    },
+    "ratings": {
+      "mental": 70,
+      "physical": 74,
+      "technical": 67,
+      "shooting": 68,
+      "defence": 51,
+      "overall": 70
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Stefan Ratkovic",
+    "positions": [
+      "Por"
+    ],
+    "dateOfBirth": "2004-11-01",
+    "height": 185,
+    "team": "Trento",
+    "bonusCards": [],
+    "season": "2022/23",
+    "age": 18,
+    "seasonStats": {
+      "appearances": 29,
+      "goalsConceded": 24,
+      "cleanSheets": 14,
+      "avgRating": 6.91,
+      "avgFantaRating": 6.57
+    },
+    "ratings": {
+      "mental": 61,
+      "physical": 62,
+      "goalkeeper": 74,
+      "overall": 72
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Sven Kraft",
+    "positions": [
+      "Dc",
+      "Ds"
+    ],
+    "dateOfBirth": "2005-09-10",
+    "height": 185,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2025/26",
+    "age": 20,
+    "seasonStats": {
+      "appearances": 31,
+      "goals": 2,
+      "assists": 0,
+      "avgRating": 7.05,
+      "avgFantaRating": 7.24
+    },
+    "ratings": {
+      "mental": 81,
+      "physical": 82,
+      "technical": 43,
+      "shooting": 42,
+      "defence": 80,
+      "overall": 76
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Sven Kraft",
+    "positions": [
+      "Dc",
+      "Ds"
+    ],
+    "dateOfBirth": "2005-09-10",
+    "height": 185,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2028/29",
+    "age": 23,
+    "seasonStats": {
+      "appearances": 17,
+      "goals": 1,
+      "assists": 0,
+      "avgRating": 6.96,
+      "avgFantaRating": 7.14
+    },
+    "ratings": {
+      "mental": 80,
+      "physical": 81,
+      "technical": 42,
+      "shooting": 41,
+      "defence": 79,
+      "overall": 75
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Sven Kraft",
+    "positions": [
+      "Dc",
+      "Ds"
+    ],
+    "dateOfBirth": "2005-09-10",
+    "height": 185,
+    "team": "Freiburg",
+    "bonusCards": [
+      {
+        "type": "rookie",
+        "season": "2024/25"
+      }
+    ],
+    "season": "2024/25",
+    "age": 19,
+    "seasonStats": {
+      "appearances": 31,
+      "goals": 0,
+      "assists": 0,
+      "avgRating": 7.11,
+      "avgFantaRating": 7.11
+    },
+    "ratings": {
+      "mental": 79,
+      "physical": 80,
+      "technical": 41,
+      "shooting": 40,
+      "defence": 78,
+      "overall": 74
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Sven Kraft",
+    "positions": [
+      "Dc",
+      "Ds"
+    ],
+    "dateOfBirth": "2005-09-10",
+    "height": 185,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2026/27",
+    "age": 21,
+    "seasonStats": {
+      "appearances": 26,
+      "goals": 0,
+      "assists": 0,
+      "avgRating": 7.08,
+      "avgFantaRating": 7.08
+    },
+    "ratings": {
+      "mental": 77,
+      "physical": 78,
+      "technical": 39,
+      "shooting": 38,
+      "defence": 76,
+      "overall": 72
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Sékou Koïta",
+    "positions": [
+      "Pc"
+    ],
+    "dateOfBirth": "1999-11-28",
+    "height": 182,
+    "team": "Freiburg",
+    "bonusCards": [
+      {
+        "type": "hattrickHero",
+        "season": "2024/25",
+        "description": "Behind him celebrating, show the scoreboard, displaying that he has actually scored 5 goals in a 6-1 win against Hannover"
+      }
+    ],
+    "season": "2024/25",
+    "age": 25,
+    "seasonStats": {
+      "appearances": 32,
+      "goals": 27,
+      "assists": 6,
+      "avgRating": 7.57,
+      "avgFantaRating": 10.29
+    },
+    "ratings": {
+      "mental": 58,
+      "physical": 68,
+      "technical": 56,
+      "shooting": 66,
+      "defence": 49,
+      "overall": 64
+    },
+    "rarity": "bronze"
+  },
+  {
+    "name": "Sékou Koïta",
+    "positions": [
+      "Pc"
+    ],
+    "dateOfBirth": "1999-11-28",
+    "height": 182,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2022/23",
+    "age": 23,
+    "seasonStats": {
+      "appearances": 31,
+      "goals": 23,
+      "assists": 9,
+      "avgRating": 7.44,
+      "avgFantaRating": 9.96
+    },
+    "ratings": {
+      "mental": 57,
+      "physical": 67,
+      "technical": 55,
+      "shooting": 65,
+      "defence": 48,
+      "overall": 63
+    },
+    "rarity": "bronze"
+  },
+  {
+    "name": "Sékou Koïta",
+    "positions": [
+      "Pc"
+    ],
+    "dateOfBirth": "1999-11-28",
+    "height": 182,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2021/22",
+    "age": 22,
+    "seasonStats": {
+      "appearances": 27,
+      "goals": 17,
+      "assists": 7,
+      "avgRating": 7.34,
+      "avgFantaRating": 9.49
+    },
+    "ratings": {
+      "mental": 56,
+      "physical": 66,
+      "technical": 54,
+      "shooting": 64,
+      "defence": 47,
+      "overall": 62
+    },
+    "rarity": "bronze"
+  },
+  {
+    "name": "Sékou Koïta",
+    "positions": [
+      "Pc"
+    ],
+    "dateOfBirth": "1999-11-28",
+    "height": 182,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2023/24",
+    "age": 24,
+    "seasonStats": {
+      "appearances": 26,
+      "goals": 15,
+      "assists": 6,
+      "avgRating": 7.24,
+      "avgFantaRating": 9.2
+    },
+    "ratings": {
+      "mental": 54,
+      "physical": 64,
+      "technical": 52,
+      "shooting": 62,
+      "defence": 45,
+      "overall": 60
+    },
+    "rarity": "bronze"
+  },
+  {
+    "name": "Sérgio Guilherme",
+    "positions": [
+      "Trq",
+      "Pc"
+    ],
+    "dateOfBirth": "2004-12-16",
+    "height": 178,
+    "team": "Trento",
+    "bonusCards": [],
+    "season": "2022/23",
+    "age": 18,
+    "seasonStats": {
+      "appearances": 27,
+      "goals": 3,
+      "assists": 2,
+      "avgRating": 6.86,
+      "avgFantaRating": 7.27
+    },
+    "ratings": {
+      "mental": 61,
+      "physical": 61,
+      "technical": 47,
+      "shooting": 40,
+      "defence": 42,
+      "overall": 50
+    },
+    "rarity": "bronze"
+  },
+  {
+    "name": "Thami Xulu",
+    "positions": [
+      "Dc"
+    ],
+    "dateOfBirth": "2007-07-15",
+    "height": 189,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2030/31",
+    "age": 23,
+    "seasonStats": {
+      "appearances": 26,
+      "goals": 3,
+      "assists": 2,
+      "avgRating": 7.37,
+      "avgFantaRating": 7.79
+    },
+    "ratings": {
+      "mental": 86,
+      "physical": 83,
+      "technical": 45,
+      "shooting": 42,
+      "defence": 95,
+      "overall": 86
+    },
+    "rarity": "diamond"
+  },
+  {
+    "name": "Thami Xulu",
+    "positions": [
+      "Dc"
+    ],
+    "dateOfBirth": "2007-07-15",
+    "height": 189,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2029/30",
+    "age": 22,
+    "seasonStats": {
+      "appearances": 24,
+      "goals": 3,
+      "assists": 0,
+      "avgRating": 7.14,
+      "avgFantaRating": 7.51
+    },
+    "ratings": {
+      "mental": 85,
+      "physical": 82,
+      "technical": 44,
+      "shooting": 41,
+      "defence": 94,
+      "overall": 85
+    },
+    "rarity": "diamond"
+  },
+  {
+    "name": "Thami Xulu",
+    "positions": [
+      "Dc"
+    ],
+    "dateOfBirth": "2007-07-15",
+    "height": 189,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2027/28",
+    "age": 20,
+    "seasonStats": {
+      "appearances": 16,
+      "goals": 1,
+      "assists": 1,
+      "avgRating": 7.21,
+      "avgFantaRating": 7.46
+    },
+    "ratings": {
+      "mental": 84,
+      "physical": 81,
+      "technical": 43,
+      "shooting": 40,
+      "defence": 93,
+      "overall": 84
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Thami Xulu",
+    "positions": [
+      "Dc"
+    ],
+    "dateOfBirth": "2007-07-15",
+    "height": 189,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2028/29",
+    "age": 21,
+    "seasonStats": {
+      "appearances": 22,
+      "goals": 0,
+      "assists": 1,
+      "avgRating": 7.11,
+      "avgFantaRating": 7.16
+    },
+    "ratings": {
+      "mental": 82,
+      "physical": 79,
+      "technical": 41,
+      "shooting": 38,
+      "defence": 91,
+      "overall": 82
+    },
+    "rarity": "gold"
+  },
+  {
+    "name": "Turgay Yilmaz",
+    "positions": [
+      "Ds",
+      "M",
+      "Cc"
+    ],
+    "dateOfBirth": "2003-02-21",
+    "height": 174,
+    "team": "Freiburg",
+    "bonusCards": [
+      {
+        "type": "intenseEnforcer",
+        "season": "2024/25",
+        "age": 21
+      }
+    ],
+    "season": "2021/22",
+    "age": 18,
+    "seasonStats": {
+      "appearances": 31,
+      "goals": 4,
+      "assists": 5,
+      "avgRating": 7.27,
+      "avgFantaRating": 7.82
+    },
+    "ratings": {
+      "mental": 84,
+      "physical": 73,
+      "technical": 58,
+      "shooting": 47,
+      "defence": 70,
+      "overall": 71
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Turgay Yilmaz",
+    "positions": [
+      "Ds",
+      "M",
+      "Cc"
+    ],
+    "dateOfBirth": "2003-02-21",
+    "height": 174,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2022/23",
+    "age": 19,
+    "seasonStats": {
+      "appearances": 29,
+      "goals": 2,
+      "assists": 6,
+      "avgRating": 7.14,
+      "avgFantaRating": 7.55
+    },
+    "ratings": {
+      "mental": 83,
+      "physical": 72,
+      "technical": 57,
+      "shooting": 46,
+      "defence": 69,
+      "overall": 70
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Turgay Yilmaz",
+    "positions": [
+      "Ds",
+      "M",
+      "Cc"
+    ],
+    "dateOfBirth": "2003-02-21",
+    "height": 174,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2028/29",
+    "age": 25,
+    "seasonStats": {
+      "appearances": 19,
+      "goals": 0,
+      "assists": 7,
+      "avgRating": 7.16,
+      "avgFantaRating": 7.53
+    },
+    "ratings": {
+      "mental": 82,
+      "physical": 71,
+      "technical": 56,
+      "shooting": 45,
+      "defence": 68,
+      "overall": 69
+    },
+    "rarity": "silver"
+  },
+  {
+    "name": "Turgay Yilmaz",
+    "positions": [
+      "Ds",
+      "M",
+      "Cc"
+    ],
+    "dateOfBirth": "2003-02-21",
+    "height": 174,
+    "team": "Freiburg",
+    "bonusCards": [],
+    "season": "2024/25",
+    "age": 21,
+    "seasonStats": {
+      "appearances": 22,
+      "goals": 2,
+      "assists": 1,
+      "avgRating": 7.2,
+      "avgFantaRating": 7.52
+    },
+    "ratings": {
+      "mental": 80,
+      "physical": 69,
+      "technical": 54,
+      "shooting": 43,
+      "defence": 66,
+      "overall": 67
+    },
+    "rarity": "silver"
+  }
+]
