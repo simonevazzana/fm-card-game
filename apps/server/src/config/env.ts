@@ -25,6 +25,17 @@ const envSchema = z.object({
     .min(1)
     .default('postgresql://cardgame:cardgame@127.0.0.1:5432/cardgame'),
   DATABASE_POOL_SIZE: z.coerce.number().int().min(1).max(50).default(5),
+  JWT_SECRET: z
+    .string()
+    .min(32)
+    .default(''),
+  JWT_TTL_DAYS: z.coerce.number().int().min(1).max(365).default(30),
+  PUBLIC_WEB_URL: z.url().default('http://localhost:5173'),
+  GOOGLE_CLIENT_ID: z.string().default(''),
+  GOOGLE_CLIENT_SECRET: z.string().default(''),
+  GOOGLE_REDIRECT_URI: z
+    .url()
+    .default('http://localhost:3000/auth/google/callback'),
 })
 
 export type LogLevel = (typeof LOG_LEVELS)[number]
@@ -37,6 +48,12 @@ export type AppConfig = {
   corsOrigin: true | string[]
   databaseUrl: string
   databasePoolSize: number
+  jwtSecret: string
+  jwtTtlDays: number
+  publicWebUrl: string
+  googleClientId: string
+  googleClientSecret: string
+  googleRedirectUri: string
 }
 
 function loadProcessEnv(): NodeJS.ProcessEnv {
@@ -76,5 +93,11 @@ export function loadConfig(env: NodeJS.ProcessEnv = loadProcessEnv()): AppConfig
     corsOrigin: origins.includes('*') ? true : origins,
     databaseUrl: parsed.data.DATABASE_URL,
     databasePoolSize: parsed.data.DATABASE_POOL_SIZE,
+    jwtSecret: parsed.data.JWT_SECRET,
+    jwtTtlDays: parsed.data.JWT_TTL_DAYS,
+    publicWebUrl: parsed.data.PUBLIC_WEB_URL,
+    googleClientId: parsed.data.GOOGLE_CLIENT_ID,
+    googleClientSecret: parsed.data.GOOGLE_CLIENT_SECRET,
+    googleRedirectUri: parsed.data.GOOGLE_REDIRECT_URI,
   }
 }

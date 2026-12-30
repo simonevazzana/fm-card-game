@@ -58,4 +58,5 @@ export type InterServerEvents = Record<string, never>
 
 export type SocketData = {
   connectionId: string
+  googleSub?: string
 }

@@ -47,6 +47,7 @@ export default defineConfig({
         cleanupOutdatedCaches: true,
         globPatterns: ['**/*.{js,css,html,ico,png,svg,webmanifest}'],
         navigateFallback: '/index.html',
+        navigateFallbackDenylist: [/^\/api\//, /^\/auth\//],
       },
       devOptions: {
         enabled: false,
@@ -55,6 +56,10 @@ export default defineConfig({
   ],
   server: {
     host: true,
+    proxy: {
+      '/api': 'http://localhost:3000',
+      '/auth': 'http://localhost:3000',
+    },
   },
   preview: {
     host: true,

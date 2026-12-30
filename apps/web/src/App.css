@@ -350,3 +350,179 @@
     transition: none !important;
   }
 }
+
+.auth-card {
+  padding: 1.2rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  background: rgba(10, 34, 26, 0.55);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.auth-card__title {
+  margin: 0 0 0.45rem;
+  font-size: 1.3rem;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+}
+
+.auth-card__copy {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.auth-card__error {
+  margin: 0.85rem 0 0;
+  padding: 0.65rem 0.75rem;
+  color: #ffd7d2;
+  font-size: 0.82rem;
+  line-height: 1.35;
+  border: 1px solid rgba(255, 120, 105, 0.35);
+  border-radius: var(--radius-md);
+  background: rgba(130, 37, 29, 0.32);
+}
+
+.google-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  width: 100%;
+  min-height: 3rem;
+  margin-top: 1.1rem;
+  padding: 0.75rem 1rem;
+  color: var(--accent-ink);
+  font-size: 0.94rem;
+  font-weight: 800;
+  text-decoration: none;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: var(--accent);
+  box-shadow: 0 10px 30px rgba(201, 242, 107, 0.16);
+}
+
+.google-button:active {
+  transform: translateY(1px);
+}
+
+.google-button__mark {
+  width: 1.15rem;
+  height: 1.15rem;
+  padding: 0.15rem;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.username-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  margin-top: 1.1rem;
+}
+
+.username-form label {
+  color: var(--text);
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.username-form input {
+  width: 100%;
+  min-height: 2.9rem;
+  padding: 0.7rem 0.8rem;
+  color: var(--text);
+  font: inherit;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  outline: none;
+  background: rgba(4, 18, 13, 0.55);
+}
+
+.username-form input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(201, 242, 107, 0.12);
+}
+
+.username-form__hint {
+  margin: 0;
+  color: var(--faint);
+  font-size: 0.72rem;
+}
+
+.primary-button {
+  min-height: 2.9rem;
+  margin-top: 0.5rem;
+  padding: 0.7rem 1rem;
+  color: var(--accent-ink);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 800;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: var(--accent);
+}
+
+.primary-button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.text-button {
+  display: block;
+  margin-top: 0.9rem;
+  padding: 0;
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.78rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.profile-card__head {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+}
+
+.profile-card__avatar {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 3.25rem;
+  height: 3.25rem;
+  color: var(--accent-ink);
+  font-size: 1.25rem;
+  font-weight: 800;
+  border-radius: 1rem;
+  background: var(--accent);
+}
+
+.profile-card__identity {
+  min-width: 0;
+}
+
+.profile-card__email {
+  margin: 0.25rem 0 0;
+  overflow: hidden;
+  color: var(--faint);
+  font-size: 0.75rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.profile-card__head .text-button {
+  margin: 0 0 0 auto;
+  white-space: nowrap;
+}
+
+.profile-card .pitch-card__stats {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}

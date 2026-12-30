@@ -1,4 +1,5 @@
 import { buildApp } from './app.js'
+import { readAuthFromCookieHeader } from './auth/session.js'
 import { loadConfig } from './config/env.js'
 import { attachSocketServer } from './realtime/socket.js'
 
@@ -6,6 +7,7 @@ const config = loadConfig()
 const { app } = await buildApp(config)
 const io = attachSocketServer(app.server, {
   corsOrigin: config.corsOrigin,
+  verifyAuth: (cookieHeader) => readAuthFromCookieHeader(cookieHeader, app),
 })
 
 let shuttingDown = false

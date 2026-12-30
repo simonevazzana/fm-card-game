@@ -14,6 +14,7 @@
     "build": "pnpm -r build",
     "build:packages": "pnpm --filter @fm-card-game/protocol --filter @fm-card-game/game-engine build",
     "start:server": "pnpm --filter @fm-card-game/server start",
+    "db:migrate": "pnpm --filter @fm-card-game/server db:migrate",
     "lint": "pnpm -r lint",
     "typecheck": "pnpm build:packages && pnpm -r typecheck",
     "preview": "pnpm --filter @fm-card-game/web preview",

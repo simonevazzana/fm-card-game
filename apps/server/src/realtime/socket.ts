@@ -1,6 +1,7 @@
 import { randomUUID } from 'node:crypto'
 import type { Server as HttpServer } from 'node:http'
 import { Server } from 'socket.io'
+import type { AuthUser } from '../auth/session.js'
 import {
   PROTOCOL_VERSION,
   SOCKET_EVENTS,
@@ -13,11 +14,12 @@ import {
 
 export type AttachSocketServerOptions = {
   corsOrigin: true | string[]
+  verifyAuth: (cookieHeader: string | undefined) => AuthUser | null
 }
 
 export function attachSocketServer(
   httpServer: HttpServer,
-  { corsOrigin }: AttachSocketServerOptions,
+  { corsOrigin, verifyAuth }: AttachSocketServerOptions,
 ) {
   const io = new Server<
     ClientToServerEvents,
@@ -30,6 +32,18 @@ export function attachSocketServer(
       origin: corsOrigin,
       credentials: true,
     },
+  })
+
+  io.use((socket, next) => {
+    const auth = verifyAuth(socket.handshake.headers.cookie)
+
+    if (!auth) {
+      next(new Error('unauthorized'))
+      return
+    }
+
+    socket.data.googleSub = auth.googleSub
+    next()
   })
 
   io.on('connection', (socket) => {

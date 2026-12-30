@@ -1,8 +1,13 @@
 import Fastify, { type FastifyInstance } from 'fastify'
+import cookie from '@fastify/cookie'
 import cors from '@fastify/cors'
+import jwt from '@fastify/jwt'
 import type { AppConfig } from './config/env.js'
 import { createDatabase, type Database } from './db/client.js'
+import { AUTH_COOKIE_NAME } from './auth/session.js'
+import { registerAuthGuard, registerAuthRoutes } from './http/auth.js'
 import { registerHealthRoutes } from './http/health.js'
+import { registerUserRoutes } from './http/users.js'
 
 export type BuiltApp = {
   app: FastifyInstance
@@ -27,6 +32,20 @@ export async function buildApp(
     credentials: true,
   })
 
+  await app.register(cookie, {
+    secret: config.jwtSecret,
+  })
+
+  await app.register(jwt, {
+    secret: config.jwtSecret,
+    cookie: {
+      cookieName: AUTH_COOKIE_NAME,
+      signed: false,
+    },
+  })
+
+  registerAuthGuard(app)
+
   const db =
     providedDb ??
     createDatabase({
@@ -44,6 +63,8 @@ export async function buildApp(
   }
 
   registerHealthRoutes(app, db)
+  registerAuthRoutes(app, config, db)
+  registerUserRoutes(app, db)
 
   return { app, db }
 }
