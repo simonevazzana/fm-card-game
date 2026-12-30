@@ -1,0 +1,63 @@
+:root {
+  font-family:
+    "Avenir Next", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont,
+    sans-serif;
+  color: #f5f2e8;
+  background: #061611;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-tap-highlight-color: transparent;
+
+  --bg: #061611;
+  --surface: rgba(17, 49, 37, 0.72);
+  --border: rgba(237, 246, 239, 0.12);
+  --border-strong: rgba(237, 246, 239, 0.2);
+  --text: #f5f2e8;
+  --muted: #a4b8ac;
+  --faint: #738b7d;
+  --accent: #c9f26b;
+  --accent-ink: #0b251a;
+  --radius-xl: 28px;
+  --radius-lg: 20px;
+  --radius-md: 14px;
+
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  background: var(--bg);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100dvh;
+  overflow-x: hidden;
+  background: var(--bg);
+}
+
+#root {
+  min-height: 100dvh;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+a {
+  touch-action: manipulation;
+}
+
+::selection {
+  color: var(--accent-ink);
+  background: var(--accent);
+}
