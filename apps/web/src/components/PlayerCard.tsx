@@ -1,0 +1,174 @@
+import {
+  BallIcon,
+  BootIcon,
+  BrainIcon,
+  CalendarIcon,
+  ConcededBallIcon,
+  ExplosionIcon,
+  FieldIcon,
+  GloveIcon,
+  GraphIcon,
+  MuscleIcon,
+  RulerIcon,
+  ShieldIcon,
+  SparkleGraphIcon,
+  WrenchIcon
+} from './StatIcons.tsx'
+
+export type PlayerCardData = {
+  id: string
+  name: string
+  positions: string[]
+  height: number
+  team: string
+  season: string
+  age: number
+  appearances: number
+  goals: number
+  goalsConceded: number
+  assists: number
+  cleanSheets: number
+  avgRating: number
+  avgFantaRating: number
+  mental: number
+  physical: number
+  technical: number
+  shooting: number
+  defence: number
+  goalkeeper: number
+  overall: number
+  rarity: string
+  quantity: number
+}
+
+function formatRating (value: number): string {
+  return value.toFixed(2)
+}
+
+function formatSeason (season: string): string {
+  if (season.includes('/')) {
+    return season
+  }
+
+  const endYear = Number.parseInt(season, 10)
+
+  if (Number.isNaN(endYear)) {
+    return season
+  }
+
+  return `${2000 + endYear - 1}/${String(endYear).padStart(2, '0')}`
+}
+
+export function PlayerCard ({ card }: { card: PlayerCardData }) {
+  const isGoalkeeper = card.positions.includes('Por')
+  const rarityClass = card.rarity.toLowerCase()
+
+  return (
+    <article className={`player-card player-card--${rarityClass}`}>
+      <div className='player-card__art' aria-hidden='true'>
+        <span className='player-card__placeholder'>Image</span>
+      </div>
+
+      <header className='player-card__header'>
+        <span className='player-card__rarity'>{card.rarity}</span>
+        <span className='player-card__positions'>
+          {card.positions.join(' · ')}
+        </span>
+        <span className='player-card__overall' title='Overall'>
+          {card.overall}
+        </span>
+      </header>
+
+      <div className='player-card__stats'>
+        <dl className='player-card__column'>
+          <div className='player-card__metric' title='Age'>
+            <dt aria-label='Age'><CalendarIcon /></dt>
+            <dd>{card.age}</dd>
+          </div>
+          <div className='player-card__metric' title='Height'>
+            <dt aria-label='Height'><RulerIcon /></dt>
+            <dd>{card.height} cm</dd>
+          </div>
+          <div className='player-card__metric' title='Appearances'>
+            <dt aria-label='Appearances'><FieldIcon /></dt>
+            <dd>{card.appearances}</dd>
+          </div>
+          {isGoalkeeper
+            ? (
+              <>
+                <div className='player-card__metric' title='Goals conceded'>
+                  <dt aria-label='Goals conceded'><ConcededBallIcon /></dt>
+                  <dd>{card.goalsConceded}</dd>
+                </div>
+                <div className='player-card__metric' title='Clean sheets'>
+                  <dt aria-label='Clean sheets'><GloveIcon /></dt>
+                  <dd>{card.cleanSheets}</dd>
+                </div>
+              </>
+              )
+            : (
+              <>
+                <div className='player-card__metric' title='Goals'>
+                  <dt aria-label='Goals'><BallIcon /></dt>
+                  <dd>{card.goals}</dd>
+                </div>
+                <div className='player-card__metric' title='Assists'>
+                  <dt aria-label='Assists'><BootIcon /></dt>
+                  <dd>{card.assists}</dd>
+                </div>
+              </>
+              )}
+          <div className='player-card__metric' title='Average rating'>
+            <dt aria-label='Average rating'><GraphIcon /></dt>
+            <dd>{formatRating(card.avgRating)}</dd>
+          </div>
+          <div className='player-card__metric' title='Average Fanta rating'>
+            <dt aria-label='Average Fanta rating'><SparkleGraphIcon /></dt>
+            <dd>{formatRating(card.avgFantaRating)}</dd>
+          </div>
+        </dl>
+
+        <dl className='player-card__column player-card__column--ratings'>
+          <div className='player-card__metric' title='Mental'>
+            <dt aria-label='Mental'><BrainIcon /></dt>
+            <dd>{card.mental}</dd>
+          </div>
+          <div className='player-card__metric' title='Physical'>
+            <dt aria-label='Physical'><MuscleIcon /></dt>
+            <dd>{card.physical}</dd>
+          </div>
+          {isGoalkeeper
+            ? (
+              <div className='player-card__metric' title='Goalkeeper'>
+                <dt aria-label='Goalkeeper'><GloveIcon /></dt>
+                <dd>{card.goalkeeper}</dd>
+              </div>
+              )
+            : (
+              <>
+                <div className='player-card__metric' title='Technical'>
+                  <dt aria-label='Technical'><WrenchIcon /></dt>
+                  <dd>{card.technical}</dd>
+                </div>
+                <div className='player-card__metric' title='Shooting'>
+                  <dt aria-label='Shooting'><ExplosionIcon /></dt>
+                  <dd>{card.shooting}</dd>
+                </div>
+                <div className='player-card__metric' title='Defence'>
+                  <dt aria-label='Defence'><ShieldIcon /></dt>
+                  <dd>{card.defence}</dd>
+                </div>
+              </>
+              )}
+        </dl>
+      </div>
+
+      <footer className='player-card__footer'>
+        <h3 className='player-card__name'>{card.name}</h3>
+        <p className='player-card__meta'>
+          {card.team} · {formatSeason(card.season)}
+        </p>
+      </footer>
+    </article>
+  )
+}

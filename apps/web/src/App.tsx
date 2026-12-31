@@ -1,5 +1,7 @@
 import { useEffect, useState, type FormEvent } from 'react'
 import { BrandMark } from './components/BrandMark.tsx'
+import { CardsTab } from './components/CardsTab.tsx'
+import type { PlayerCardData } from './components/PlayerCard.tsx'
 import './App.css'
 
 type User = {
@@ -26,6 +28,14 @@ type AuthState =
   | { status: 'signed-out', error: string | null }
   | { status: 'needs-username', google: GoogleProfile }
   | { status: 'signed-in', google: GoogleProfile, user: User }
+
+type TabId = 'home' | 'cards' | 'play'
+
+const tabs: Array<{ id: TabId, label: string }> = [
+  { id: 'home', label: 'Home' },
+  { id: 'cards', label: 'Cards' },
+  { id: 'play', label: 'Play' }
+]
 
 const upcoming = [
   {
@@ -221,8 +231,24 @@ function ProfileCard ({
   )
 }
 
+function PlayTab () {
+  return (
+    <section className='tab-panel play-tab' aria-labelledby='play-title'>
+      <p className='eyebrow'>Play</p>
+      <h1 id='play-title' className='tab-panel__title'>Coming soon</h1>
+      <p className='tab-message'>
+        Online matches are almost ready. Check back soon.
+      </p>
+    </section>
+  )
+}
+
 function App () {
   const [auth, setAuth] = useState<AuthState>({ status: 'loading' })
+  const [activeTab, setActiveTab] = useState<TabId>('home')
+  const [cards, setCards] = useState<PlayerCardData[]>([])
+  const [cardsLoading, setCardsLoading] = useState(false)
+  const [cardsError, setCardsError] = useState<string | null>(null)
 
   useEffect(() => {
     let cancelled = false
@@ -290,6 +316,52 @@ function App () {
     }
   }, [])
 
+  useEffect(() => {
+    if (auth.status !== 'signed-in') {
+      setCards([])
+      setCardsError(null)
+      setCardsLoading(false)
+      return
+    }
+
+    let cancelled = false
+
+    async function loadCards () {
+      setCardsLoading(true)
+      setCardsError(null)
+
+      try {
+        const response = await fetch('/api/users/me/cards', {
+          credentials: 'include'
+        })
+
+        if (!response.ok) {
+          throw new Error('Cards request failed')
+        }
+
+        const data = await response.json() as { cards: PlayerCardData[] }
+
+        if (!cancelled) {
+          setCards(data.cards)
+        }
+      } catch {
+        if (!cancelled) {
+          setCardsError('Could not load your cards.')
+        }
+      } finally {
+        if (!cancelled) {
+          setCardsLoading(false)
+        }
+      }
+    }
+
+    loadCards()
+
+    return () => {
+      cancelled = true
+    }
+  }, [auth.status])
+
   async function handleLogout () {
     try {
       await fetch('/auth/logout', {
@@ -298,6 +370,7 @@ function App () {
       })
     } finally {
       setAuth({ status: 'signed-out', error: null })
+      setActiveTab('home')
     }
   }
 
@@ -317,122 +390,157 @@ function App () {
       </header>
 
       <main className='main'>
-        <section className='hero' aria-labelledby='hero-title'>
-          <p className='eyebrow'>From your saves to the table</p>
-          <h1 id='hero-title'>
-            Build the squad.
-            <br />
-            <span>Play the cards.</span>
-          </h1>
-          <p className='hero__copy'>
-            A phone-first card game built around the players, stats, and
-            stories from your Football Manager saves.
-          </p>
-        </section>
-
-        {auth.status === 'loading' && (
-          <section className='auth-card' aria-live='polite'>
-            <p className='auth-card__copy'>Checking your session…</p>
-          </section>
-        )}
-
-        {auth.status === 'signed-out' && (
-          <section className='auth-card' aria-labelledby='login-title'>
-            <p className='pitch-card__label'>Sign in</p>
-            <h2 id='login-title' className='auth-card__title'>
-              Save your squad
-            </h2>
-            <p className='auth-card__copy'>
-              Continue with Google to keep your packs, shards, and progress
-              tied to your account.
-            </p>
-            {auth.error && (
-              <p className='auth-card__error' role='alert'>{auth.error}</p>
-            )}
-            <a className='google-button' href='/auth/google'>
-              <GoogleMark />
-              <span>Continue with Google</span>
-            </a>
-          </section>
-        )}
-
-        {auth.status === 'needs-username' && (
-          <UsernameForm
-            google={auth.google}
-            onCreated={(user) =>
-              setAuth({
-                status: 'signed-in',
-                google: auth.google,
-                user
-              })}
-            onLogout={handleLogout}
-          />
-        )}
-
         {auth.status === 'signed-in'
           ? (
-            <ProfileCard
-              google={auth.google}
-              user={auth.user}
-              onLogout={handleLogout}
-            />
+            <>
+              {activeTab === 'home' && (
+                <ProfileCard
+                  google={auth.google}
+                  user={auth.user}
+                  onLogout={handleLogout}
+                />
+              )}
+              {activeTab === 'cards' && (
+                <CardsTab
+                  cards={cards}
+                  loading={cardsLoading}
+                  error={cardsError}
+                />
+              )}
+              {activeTab === 'play' && <PlayTab />}
+            </>
             )
           : (
-            <section className='pitch-card' aria-labelledby='status-title'>
-              <div className='pitch-card__head'>
-                <div className='pitch-card__crest'>
-                  <BrandMark className='pitch-card__mark' />
-                </div>
-                <div>
-                  <p className='pitch-card__label'>Foundation</p>
-                  <h2 id='status-title' className='pitch-card__title'>
-                    Ready for kick-off
+            <>
+              <section className='hero' aria-labelledby='hero-title'>
+                <p className='eyebrow'>From your saves to the table</p>
+                <h1 id='hero-title'>
+                  Build the squad.
+                  <br />
+                  <span>Play the cards.</span>
+                </h1>
+                <p className='hero__copy'>
+                  A phone-first card game built around the players, stats, and
+                  stories from your Football Manager saves.
+                </p>
+              </section>
+
+              {auth.status === 'loading' && (
+                <section className='auth-card' aria-live='polite'>
+                  <p className='auth-card__copy'>Checking your session…</p>
+                </section>
+              )}
+
+              {auth.status === 'signed-out' && (
+                <section className='auth-card' aria-labelledby='login-title'>
+                  <p className='pitch-card__label'>Sign in</p>
+                  <h2 id='login-title' className='auth-card__title'>
+                    Save your squad
                   </h2>
-                </div>
-                <span className='pitch-card__version'>v0.1</span>
-              </div>
+                  <p className='auth-card__copy'>
+                    Continue with Google to keep your packs, shards, and progress
+                    tied to your account.
+                  </p>
+                  {auth.error && (
+                    <p className='auth-card__error' role='alert'>{auth.error}</p>
+                  )}
+                  <a className='google-button' href='/auth/google'>
+                    <GoogleMark />
+                    <span>Continue with Google</span>
+                  </a>
+                </section>
+              )}
 
-              <dl className='pitch-card__stats'>
-                <div>
-                  <dt>UI</dt>
-                  <dd>React 19</dd>
+              {auth.status === 'needs-username' && (
+                <UsernameForm
+                  google={auth.google}
+                  onCreated={(user) =>
+                    setAuth({
+                      status: 'signed-in',
+                      google: auth.google,
+                      user
+                    })}
+                  onLogout={handleLogout}
+                />
+              )}
+
+              <section className='pitch-card' aria-labelledby='status-title'>
+                <div className='pitch-card__head'>
+                  <div className='pitch-card__crest'>
+                    <BrandMark className='pitch-card__mark' />
+                  </div>
+                  <div>
+                    <p className='pitch-card__label'>Foundation</p>
+                    <h2 id='status-title' className='pitch-card__title'>
+                      Ready for kick-off
+                    </h2>
+                  </div>
+                  <span className='pitch-card__version'>v0.1</span>
                 </div>
-                <div>
-                  <dt>Build</dt>
-                  <dd>Vite 6</dd>
-                </div>
-                <div>
-                  <dt>Shell</dt>
-                  <dd>Installable PWA</dd>
-                </div>
-              </dl>
-            </section>
+
+                <dl className='pitch-card__stats'>
+                  <div>
+                    <dt>UI</dt>
+                    <dd>React 19</dd>
+                  </div>
+                  <div>
+                    <dt>Build</dt>
+                    <dd>Vite 6</dd>
+                  </div>
+                  <div>
+                    <dt>Shell</dt>
+                    <dd>Installable PWA</dd>
+                  </div>
+                </dl>
+              </section>
+
+              <section className='upcoming' aria-labelledby='upcoming-title'>
+                <h2 id='upcoming-title' className='section-title'>
+                  Next up
+                </h2>
+                <ol className='upcoming__list'>
+                  {upcoming.map((item) => (
+                    <li key={item.number} className='upcoming__item'>
+                      <span className='upcoming__number' aria-hidden='true'>
+                        {item.number}
+                      </span>
+                      <div>
+                        <h3>{item.title}</h3>
+                        <p>{item.description}</p>
+                      </div>
+                    </li>
+                  ))}
+                </ol>
+              </section>
+            </>
             )}
-
-        <section className='upcoming' aria-labelledby='upcoming-title'>
-          <h2 id='upcoming-title' className='section-title'>
-            Next up
-          </h2>
-          <ol className='upcoming__list'>
-            {upcoming.map((item) => (
-              <li key={item.number} className='upcoming__item'>
-                <span className='upcoming__number' aria-hidden='true'>
-                  {item.number}
-                </span>
-                <div>
-                  <h3>{item.title}</h3>
-                  <p>{item.description}</p>
-                </div>
-              </li>
-            ))}
-          </ol>
-        </section>
       </main>
 
-      <footer className='footer'>
-        <span className='footer__dot' aria-hidden='true' />
-        Offline-ready app shell
-      </footer>
+      {auth.status === 'signed-in'
+        ? (
+          <footer className='tab-bar'>
+            <nav className='tab-bar__nav' aria-label='Main navigation'>
+              {tabs.map((tab) => (
+                <button
+                  key={tab.id}
+                  type='button'
+                  className={`tab-bar__button${activeTab === tab.id ? ' tab-bar__button--active' : ''}`}
+                  aria-current={activeTab === tab.id ? 'page' : undefined}
+                  onClick={() => setActiveTab(tab.id)}
+                >
+                  {tab.label}
+                </button>
+              ))}
+            </nav>
+          </footer>
+          )
+        : (
+          <footer className='footer'>
+            <span className='footer__dot' aria-hidden='true' />
+            Offline-ready app shell
+          </footer>
+          )}
+
     </div>
   )
 }

@@ -11,6 +11,32 @@ type StarterCardRow = {
   rarity: string
 }
 
+export type UserCard = {
+  id: string
+  name: string
+  positions: string[]
+  height: number
+  team: string
+  season: string
+  age: number
+  appearances: number
+  goals: number
+  goalsConceded: number
+  assists: number
+  cleanSheets: number
+  avgRating: number
+  avgFantaRating: number
+  mental: number
+  physical: number
+  technical: number
+  shooting: number
+  defence: number
+  goalkeeper: number
+  overall: number
+  rarity: string
+  quantity: number
+}
+
 export async function grantStarterCards(
   db: Queryable,
   userId: number,
@@ -48,4 +74,45 @@ export async function grantStarterCards(
   )
 
   return cardIds
+}
+
+export async function findUserCards(
+  db: Queryable,
+  userId: number,
+): Promise<UserCard[]> {
+  const result = await db.query<UserCard>(
+    `
+      SELECT
+        c.id,
+        c.name,
+        c.positions,
+        c.height,
+        c.team,
+        c.season,
+        c.age,
+        c.appearances,
+        c.goals,
+        c."goalsConceded",
+        c.assists,
+        c."cleanSheets",
+        c."avgRating",
+        c."avgFantaRating",
+        c.mental,
+        c.physical,
+        c.technical,
+        c.shooting,
+        c.defence,
+        c.goalkeeper,
+        c.overall,
+        c.rarity,
+        uc.quantity
+      FROM user_cards uc
+      JOIN cards c ON c.id = uc.card_id
+      WHERE uc.user_id = $1
+      ORDER BY c.overall DESC, c.name ASC, c.id ASC
+    `,
+    [userId],
+  )
+
+  return result.rows
 }
