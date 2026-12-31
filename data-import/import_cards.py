@@ -22,6 +22,7 @@ DB_NAME = "cardgame"
 COLUMNS = (
     "id",
     "player_id",
+    "fm_version",
     "name",
     "positions",
     "height",
@@ -30,11 +31,11 @@ COLUMNS = (
     "age",
     "appearances",
     "goals",
-    "goalsConceded",
+    "goals_conceded",
     "assists",
-    "cleanSheets",
-    "avgRating",
-    "avgFantaRating",
+    "clean_sheets",
+    "avg_rating",
+    "avg_fanta_rating",
     "mental",
     "physical",
     "technical",
@@ -49,6 +50,7 @@ CREATE_TABLE_SQL = """
 CREATE TABLE IF NOT EXISTS cards (
     id TEXT PRIMARY KEY,
     player_id INTEGER NOT NULL,
+    fm_version INTEGER NOT NULL,
     name TEXT NOT NULL,
     positions TEXT[] NOT NULL,
     height INTEGER NOT NULL,
@@ -57,11 +59,11 @@ CREATE TABLE IF NOT EXISTS cards (
     age INTEGER NOT NULL,
     appearances INTEGER NOT NULL,
     goals INTEGER NOT NULL,
-    "goalsConceded" INTEGER NOT NULL,
+    goals_conceded INTEGER NOT NULL,
     assists INTEGER NOT NULL,
-    "cleanSheets" INTEGER NOT NULL,
-    "avgRating" DOUBLE PRECISION NOT NULL DEFAULT 0,
-    "avgFantaRating" DOUBLE PRECISION NOT NULL DEFAULT 0,
+    clean_sheets INTEGER NOT NULL,
+    avg_rating DOUBLE PRECISION NOT NULL DEFAULT 0,
+    avg_fanta_rating DOUBLE PRECISION NOT NULL DEFAULT 0,
     mental INTEGER NOT NULL,
     physical INTEGER NOT NULL,
     technical INTEGER NOT NULL,
@@ -177,11 +179,19 @@ def make_card_id(player_id, season, rarity):
     return f"{player_id}-{short_season(season)}-{rarity}"
 
 
+def get_fm_version(card):
+    fm_version = card.get("fm-version", card.get("fmVersion"))
+    if fm_version is None:
+        raise ValueError(f"Missing fm-version for player '{card['name']}'")
+    return int(fm_version)
+
+
 def make_row(card, player_id, season, age, rarity, stats, ratings):
     season = short_season(season)
     return (
         make_card_id(player_id, season, rarity),
         player_id,
+        get_fm_version(card),
         card["name"],
         card["positions"],
         card["height"],
@@ -287,7 +297,7 @@ def import_cards(cards):
                 update_columns = ", ".join(
                     f'"{column}" = EXCLUDED."{column}"'
                     for column in COLUMNS
-                    if column not in ("id", "player_id", "season", "rarity")
+                    if column not in ("id", "player_id", "fm_version", "season", "rarity")
                 )
 
                 insert_sql = f"""
