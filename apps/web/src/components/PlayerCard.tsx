@@ -1,3 +1,5 @@
+import { useState } from 'react'
+import { formatRating, formatSeason } from '../lib/format.ts'
 import {
   BallIcon,
   BootIcon,
@@ -17,6 +19,7 @@ import {
 
 export type PlayerCardData = {
   id: string
+  fmVersion: number
   name: string
   positions: string[]
   height: number
@@ -41,36 +44,36 @@ export type PlayerCardData = {
   quantity: number
 }
 
-function formatRating (value: number): string {
-  return value.toFixed(2)
-}
-
-function formatSeason (season: string): string {
-  if (season.includes('/')) {
-    return season
-  }
-
-  const endYear = Number.parseInt(season, 10)
-
-  if (Number.isNaN(endYear)) {
-    return season
-  }
-
-  return `${2000 + endYear - 1}/${String(endYear).padStart(2, '0')}`
-}
-
-export function PlayerCard ({ card }: { card: PlayerCardData }) {
+export function PlayerCard ({
+  card,
+  onSelect
+}: {
+  card: PlayerCardData
+  onSelect?: (card: PlayerCardData) => void
+}) {
+  const [imageFailed, setImageFailed] = useState(false)
   const isGoalkeeper = card.positions.includes('Por')
   const rarityClass = card.rarity.toLowerCase()
 
   return (
     <article className={`player-card player-card--${rarityClass}`}>
       <div className='player-card__art' aria-hidden='true'>
-        <span className='player-card__placeholder'>Image</span>
+        {!imageFailed && (
+          <img
+            className='player-card__image'
+            src={`/card-images/${encodeURIComponent(card.id)}.webp`}
+            alt=''
+            loading='lazy'
+            onError={() => setImageFailed(true)}
+          />
+        )}
+        {imageFailed && (
+          <span className='player-card__placeholder'>Image</span>
+        )}
       </div>
 
       <header className='player-card__header'>
-        <span className='player-card__rarity'>{card.rarity}</span>
+        <span className='player-card__fm-version'>FM{card.fmVersion}</span>
         <span className='player-card__positions'>
           {card.positions.join(' · ')}
         </span>
@@ -169,6 +172,15 @@ export function PlayerCard ({ card }: { card: PlayerCardData }) {
           {card.team} · {formatSeason(card.season)}
         </p>
       </footer>
+
+      {onSelect && (
+        <button
+          className='player-card__trigger'
+          type='button'
+          onClick={() => onSelect(card)}
+          aria-label={`Open ${card.name} card details`}
+        />
+      )}
     </article>
   )
 }

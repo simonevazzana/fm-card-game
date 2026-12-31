@@ -13,6 +13,7 @@ type StarterCardRow = {
 
 export type UserCard = {
   id: string
+  fmVersion: number
   name: string
   positions: string[]
   height: number
@@ -84,6 +85,7 @@ export async function findUserCards(
     `
       SELECT
         c.id,
+        c.fm_version AS "fmVersion",
         c.name,
         c.positions,
         c.height,
@@ -92,11 +94,11 @@ export async function findUserCards(
         c.age,
         c.appearances,
         c.goals,
-        c."goalsConceded",
+        c.goals_conceded AS "goalsConceded",
         c.assists,
-        c."cleanSheets",
-        c."avgRating",
-        c."avgFantaRating",
+        c.clean_sheets AS "cleanSheets",
+        c.avg_rating AS "avgRating",
+        c.avg_fanta_rating AS "avgFantaRating",
         c.mental,
         c.physical,
         c.technical,
