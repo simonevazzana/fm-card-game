@@ -1,4 +1,4 @@
-import type { Database } from './client.js'
+import type { Queryable } from './client.js'
 
 export type UserRow = {
   id: number
@@ -11,6 +11,8 @@ export type UserRow = {
   gold_shards: number
   diamond_shards: number
   special_shards: number
+  last_time_pack_claim: Date
+  create_time: Date
 }
 
 export type UserProfile = {
@@ -23,6 +25,8 @@ export type UserProfile = {
   goldShards: number
   diamondShards: number
   specialShards: number
+  lastTimePackClaim: string
+  createTime: string
 }
 
 function toUserProfile(row: UserRow): UserProfile {
@@ -36,6 +40,8 @@ function toUserProfile(row: UserRow): UserProfile {
     goldShards: row.gold_shards,
     diamondShards: row.diamond_shards,
     specialShards: row.special_shards,
+    lastTimePackClaim: row.last_time_pack_claim.toISOString(),
+    createTime: row.create_time.toISOString(),
   }
 }
 
@@ -49,11 +55,13 @@ const USER_COLUMNS = `
   silver_shards,
   gold_shards,
   diamond_shards,
-  special_shards
+  special_shards,
+  last_time_pack_claim,
+  create_time
 `
 
 export async function findUserByGoogleSub(
-  db: Database,
+  db: Queryable,
   googleSub: string,
 ): Promise<UserProfile | null> {
   const result = await db.query<UserRow>(
@@ -66,7 +74,7 @@ export async function findUserByGoogleSub(
 }
 
 export async function createUser(
-  db: Database,
+  db: Queryable,
   googleSub: string,
   username: string,
 ): Promise<UserProfile> {
@@ -81,9 +89,11 @@ export async function createUser(
         silver_shards,
         gold_shards,
         diamond_shards,
-        special_shards
+        special_shards,
+        last_time_pack_claim,
+        create_time
       )
-      VALUES ($1, $2, 2, 0, 10, 0, 0, 0, 0)
+      VALUES ($1, $2, 2, 0, 10, 0, 0, 0, 0, NOW(), NOW())
       RETURNING ${USER_COLUMNS}
     `,
     [googleSub, username],

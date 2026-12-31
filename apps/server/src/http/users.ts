@@ -1,6 +1,7 @@
 import type { FastifyInstance } from 'fastify'
 import { z } from 'zod'
 import type { Database } from '../db/client.js'
+import { grantStarterCards } from '../db/user-cards.js'
 import { createUser, findUserByGoogleSub } from '../db/users.js'
 
 const createUserSchema = z.object({
@@ -51,7 +52,11 @@ export function registerUserRoutes(
     }
 
     try {
-      const user = await createUser(db, sub, parsed.data.username)
+      const user = await db.transaction(async (tx) => {
+        const created = await createUser(tx, sub, parsed.data.username)
+        await grantStarterCards(tx, created.id)
+        return created
+      })
 
       return reply.code(201).send({ user })
     } catch (error) {

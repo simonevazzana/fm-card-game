@@ -8,7 +8,9 @@ CREATE TABLE IF NOT EXISTS users (
   silver_shards INTEGER NOT NULL DEFAULT 0,
   gold_shards INTEGER NOT NULL DEFAULT 0,
   diamond_shards INTEGER NOT NULL DEFAULT 0,
-  special_shards INTEGER NOT NULL DEFAULT 0
+  special_shards INTEGER NOT NULL DEFAULT 0,
+  last_time_pack_claim TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  create_time TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
 
 CREATE UNIQUE INDEX IF NOT EXISTS users_username_lower_idx

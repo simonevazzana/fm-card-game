@@ -150,7 +150,7 @@ All backend routes except the public health and auth entrypoints require a valid
 
 ### Database
 
-`apps/server/migrations/001_create_users.sql` creates the `users` table (`id` identity primary key, `google_sub` unique, `username` unique case-insensitively, `time_packs`, `gameplay_packs`, `bronze_shards`, `silver_shards`, `gold_shards`, `diamond_shards`, `special_shards`). Run `pnpm db:migrate` after starting PostgreSQL or after adding migrations.
+`apps/server/migrations/001_create_users.sql` creates the `users` table (`id` identity primary key, `google_sub` unique, `username` unique case-insensitively, `time_packs`, `gameplay_packs`, `bronze_shards`, `silver_shards`, `gold_shards`, `diamond_shards`, `special_shards`, `last_time_pack_claim`, `create_time`). `last_time_pack_claim` and `create_time` default to the account creation timestamp. Run `pnpm db:migrate` after starting PostgreSQL or after adding migrations.
 
 ### Socket.IO protocol
 

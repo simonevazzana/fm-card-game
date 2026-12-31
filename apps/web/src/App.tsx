@@ -12,6 +12,8 @@ type User = {
   goldShards: number
   diamondShards: number
   specialShards: number
+  lastTimePackClaim: string
+  createTime: string
 }
 
 type GoogleProfile = {

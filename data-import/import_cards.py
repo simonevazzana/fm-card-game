@@ -21,6 +21,7 @@ DB_NAME = "cardgame"
 
 COLUMNS = (
     "id",
+    "player_id",
     "name",
     "positions",
     "height",
@@ -46,7 +47,8 @@ COLUMNS = (
 
 CREATE_TABLE_SQL = """
 CREATE TABLE IF NOT EXISTS cards (
-    id INTEGER NOT NULL,
+    id TEXT PRIMARY KEY,
+    player_id INTEGER NOT NULL,
     name TEXT NOT NULL,
     positions TEXT[] NOT NULL,
     height INTEGER NOT NULL,
@@ -68,7 +70,7 @@ CREATE TABLE IF NOT EXISTS cards (
     goalkeeper INTEGER NOT NULL,
     overall INTEGER NOT NULL,
     rarity TEXT NOT NULL,
-    PRIMARY KEY (id, season, rarity)
+    UNIQUE (player_id, season, rarity)
 );
 """
 
@@ -167,8 +169,18 @@ def apply_bonus_effect(card, bonus):
     return season, age, bonus_type, stats, ratings
 
 
+def short_season(season):
+    return season.rsplit("/", 1)[-1]
+
+
+def make_card_id(player_id, season, rarity):
+    return f"{player_id}-{short_season(season)}-{rarity}"
+
+
 def make_row(card, player_id, season, age, rarity, stats, ratings):
+    season = short_season(season)
     return (
+        make_card_id(player_id, season, rarity),
         player_id,
         card["name"],
         card["positions"],
@@ -265,7 +277,7 @@ def import_cards(cards):
                 cur.execute(CREATE_TABLE_SQL)
                 cur.execute("LOCK TABLE cards IN SHARE ROW EXCLUSIVE MODE")
 
-                cur.execute("SELECT name, MIN(id) FROM cards GROUP BY name")
+                cur.execute("SELECT name, MIN(player_id) FROM cards GROUP BY name")
                 existing_player_ids = dict(cur.fetchall())
                 rows, new_players, total_players = build_rows(
                     cards, existing_player_ids
@@ -275,13 +287,13 @@ def import_cards(cards):
                 update_columns = ", ".join(
                     f'"{column}" = EXCLUDED."{column}"'
                     for column in COLUMNS
-                    if column not in ("id", "season", "rarity")
+                    if column not in ("id", "player_id", "season", "rarity")
                 )
 
                 insert_sql = f"""
                     INSERT INTO cards ({columns})
                     VALUES %s
-                    ON CONFLICT (id, season, rarity) DO UPDATE SET
+                    ON CONFLICT (player_id, season, rarity) DO UPDATE SET
                         {update_columns}
                 """
                 execute_values(cur, insert_sql, rows)
