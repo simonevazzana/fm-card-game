@@ -1,27 +1,17 @@
 import { useEffect, useState, type FormEvent } from 'react'
 import { BrandMark } from './components/BrandMark.tsx'
 import { CardsTab } from './components/CardsTab.tsx'
+import { CollectionTab } from './components/CollectionTab.tsx'
+import { HomeTab } from './components/HomeTab.tsx'
 import type { PlayerCardData } from './components/PlayerCard.tsx'
+import {
+  GameplayPackIcon,
+  ShardIcon,
+  TimePackIcon
+} from './components/ResourceIcons.tsx'
+import { Pack } from './components/Pack.tsx'
+import type { GoogleProfile, User } from './types.ts'
 import './App.css'
-
-type User = {
-  id: number
-  username: string
-  timePacks: number
-  gameplayPacks: number
-  bronzeShards: number
-  silverShards: number
-  goldShards: number
-  diamondShards: number
-  specialShards: number
-  lastTimePackClaim: string
-  createTime: string
-}
-
-type GoogleProfile = {
-  email: string
-  name: string
-}
 
 type AuthState =
   | { status: 'loading' }
@@ -29,11 +19,12 @@ type AuthState =
   | { status: 'needs-username', google: GoogleProfile }
   | { status: 'signed-in', google: GoogleProfile, user: User }
 
-type TabId = 'home' | 'cards' | 'play'
+type TabId = 'home' | 'cards' | 'collection' | 'play'
 
 const tabs: Array<{ id: TabId, label: string }> = [
   { id: 'home', label: 'Home' },
   { id: 'cards', label: 'Cards' },
+  { id: 'collection', label: 'Collection' },
   { id: 'play', label: 'Play' }
 ]
 
@@ -168,69 +159,6 @@ function UsernameForm ({
   )
 }
 
-function ProfileCard ({
-  google,
-  user,
-  onLogout
-}: {
-  google: GoogleProfile
-  user: User
-  onLogout: () => void
-}) {
-  const initial = (user.username[0] ?? '?').toUpperCase()
-
-  return (
-    <section className='pitch-card profile-card' aria-labelledby='profile-title'>
-      <div className='profile-card__head'>
-        <div className='profile-card__avatar' aria-hidden='true'>
-          {initial}
-        </div>
-        <div className='profile-card__identity'>
-          <p className='pitch-card__label'>Manager</p>
-          <h2 id='profile-title' className='pitch-card__title'>
-            {user.username}
-          </h2>
-          <p className='profile-card__email'>{google.email}</p>
-        </div>
-        <button className='text-button' type='button' onClick={onLogout}>
-          Log out
-        </button>
-      </div>
-
-      <dl className='pitch-card__stats'>
-        <div>
-          <dt>Time packs</dt>
-          <dd>{user.timePacks}</dd>
-        </div>
-        <div>
-          <dt>Gameplay packs</dt>
-          <dd>{user.gameplayPacks}</dd>
-        </div>
-        <div>
-          <dt>Bronze shards</dt>
-          <dd>{user.bronzeShards}</dd>
-        </div>
-        <div>
-          <dt>Silver shards</dt>
-          <dd>{user.silverShards}</dd>
-        </div>
-        <div>
-          <dt>Gold shards</dt>
-          <dd>{user.goldShards}</dd>
-        </div>
-        <div>
-          <dt>Diamond shards</dt>
-          <dd>{user.diamondShards}</dd>
-        </div>
-        <div>
-          <dt>Special shards</dt>
-          <dd>{user.specialShards}</dd>
-        </div>
-      </dl>
-    </section>
-  )
-}
-
 function PlayTab () {
   return (
     <section className='tab-panel play-tab' aria-labelledby='play-title'>
@@ -249,6 +177,8 @@ function App () {
   const [cards, setCards] = useState<PlayerCardData[]>([])
   const [cardsLoading, setCardsLoading] = useState(false)
   const [cardsError, setCardsError] = useState<string | null>(null)
+  const [cardsVersion, setCardsVersion] = useState(0)
+  const [starterPackOpen, setStarterPackOpen] = useState(false)
 
   useEffect(() => {
     let cancelled = false
@@ -360,7 +290,7 @@ function App () {
     return () => {
       cancelled = true
     }
-  }, [auth.status])
+  }, [auth.status, cardsVersion])
 
   async function handleLogout () {
     try {
@@ -371,6 +301,7 @@ function App () {
     } finally {
       setAuth({ status: 'signed-out', error: null })
       setActiveTab('home')
+      setStarterPackOpen(false)
     }
   }
 
@@ -381,12 +312,78 @@ function App () {
       <header className='topbar'>
         <a className='brand' href='/' aria-label='FM Card Game home'>
           <BrandMark className='brand__mark' />
-          <span className='brand__name'>FM Card Game</span>
+          <span className='brand__name'>
+            {auth.status === 'signed-in' ? auth.user.username : 'FM Card Game'}
+          </span>
         </a>
-        <span className='status-pill'>
-          <span className='status-pill__dot' aria-hidden='true' />
-          {auth.status === 'signed-in' ? auth.user.username : 'PWA base'}
-        </span>
+
+        {auth.status === 'signed-in'
+          ? (
+            <div className='topbar__resources'>
+              <span
+                className='resource-chip'
+                title='Time packs'
+                aria-label={`Time packs: ${auth.user.timePacks}`}
+              >
+                <TimePackIcon />
+                {auth.user.timePacks}
+              </span>
+              <span
+                className='resource-chip'
+                title='Gameplay packs'
+                aria-label={`Gameplay packs: ${auth.user.gameplayPacks}`}
+              >
+                <GameplayPackIcon />
+                {auth.user.gameplayPacks}
+              </span>
+              <span
+                className='resource-chip resource-chip--bronze'
+                title='Bronze shards'
+                aria-label={`Bronze shards: ${auth.user.bronzeShards}`}
+              >
+                <ShardIcon />
+                {auth.user.bronzeShards}
+              </span>
+              <span
+                className='resource-chip resource-chip--silver'
+                title='Silver shards'
+                aria-label={`Silver shards: ${auth.user.silverShards}`}
+              >
+                <ShardIcon />
+                {auth.user.silverShards}
+              </span>
+              <span
+                className='resource-chip resource-chip--gold'
+                title='Gold shards'
+                aria-label={`Gold shards: ${auth.user.goldShards}`}
+              >
+                <ShardIcon />
+                {auth.user.goldShards}
+              </span>
+              <span
+                className='resource-chip resource-chip--diamond'
+                title='Diamond shards'
+                aria-label={`Diamond shards: ${auth.user.diamondShards}`}
+              >
+                <ShardIcon />
+                {auth.user.diamondShards}
+              </span>
+              <span
+                className='resource-chip resource-chip--special'
+                title='Special shards'
+                aria-label={`Special shards: ${auth.user.specialShards}`}
+              >
+                <ShardIcon />
+                {auth.user.specialShards}
+              </span>
+            </div>
+            )
+          : (
+            <span className='status-pill'>
+              <span className='status-pill__dot' aria-hidden='true' />
+              PWA base
+            </span>
+            )}
       </header>
 
       <main className='main'>
@@ -394,9 +391,15 @@ function App () {
           ? (
             <>
               {activeTab === 'home' && (
-                <ProfileCard
-                  google={auth.google}
+                <HomeTab
                   user={auth.user}
+                  onUserUpdated={(user) =>
+                    setAuth((current) =>
+                      current.status === 'signed-in'
+                        ? { ...current, user }
+                        : current
+                    )}
+                  onCardsChanged={() => setCardsVersion((current) => current + 1)}
                   onLogout={handleLogout}
                 />
               )}
@@ -407,6 +410,7 @@ function App () {
                   error={cardsError}
                 />
               )}
+              {activeTab === 'collection' && <CollectionTab />}
               {activeTab === 'play' && <PlayTab />}
             </>
             )
@@ -454,12 +458,14 @@ function App () {
               {auth.status === 'needs-username' && (
                 <UsernameForm
                   google={auth.google}
-                  onCreated={(user) =>
+                  onCreated={(user) => {
                     setAuth({
                       status: 'signed-in',
                       google: auth.google,
                       user
-                    })}
+                    })
+                    setStarterPackOpen(true)
+                  }}
                   onLogout={handleLogout}
                 />
               )}
@@ -541,6 +547,9 @@ function App () {
           </footer>
           )}
 
+      {starterPackOpen && cards.length > 0 && (
+        <Pack cards={cards} onClose={() => setStarterPackOpen(false)} />
+      )}
     </div>
   )
 }

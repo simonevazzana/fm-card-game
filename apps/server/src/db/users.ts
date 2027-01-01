@@ -63,9 +63,10 @@ const USER_COLUMNS = `
 export async function findUserByGoogleSub(
   db: Queryable,
   googleSub: string,
+  forUpdate = false,
 ): Promise<UserProfile | null> {
   const result = await db.query<UserRow>(
-    `SELECT ${USER_COLUMNS} FROM users WHERE google_sub = $1`,
+    `SELECT ${USER_COLUMNS} FROM users WHERE google_sub = $1${forUpdate ? ' FOR UPDATE' : ''}`,
     [googleSub],
   )
   const row = result.rows[0]

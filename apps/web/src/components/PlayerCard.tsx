@@ -173,6 +173,15 @@ export function PlayerCard ({
         </p>
       </footer>
 
+      {card.quantity > 1 && (
+        <span
+          className='player-card__quantity'
+          aria-label={`Quantity: ${card.quantity}`}
+        >
+          ×{card.quantity}
+        </span>
+      )}
+
       {onSelect && (
         <button
           className='player-card__trigger'

@@ -9,6 +9,7 @@ import { createDatabase, type Database } from './db/client.js'
 import { AUTH_COOKIE_NAME } from './auth/session.js'
 import { registerAuthGuard, registerAuthRoutes } from './http/auth.js'
 import { registerHealthRoutes } from './http/health.js'
+import { registerPackRoutes } from './http/packs.js'
 import { registerUserRoutes } from './http/users.js'
 
 export type BuiltApp = {
@@ -73,6 +74,7 @@ export async function buildApp(
   registerHealthRoutes(app, db)
   registerAuthRoutes(app, config, db)
   registerUserRoutes(app, db)
+  registerPackRoutes(app, db)
 
   return { app, db }
 }
