@@ -1,7 +1,7 @@
 import type { FastifyInstance } from 'fastify'
 import { z } from 'zod'
 import type { Database } from '../db/client.js'
-import { findUserCards, grantStarterCards } from '../db/user-cards.js'
+import { findCollectionCards, findUserCards, grantStarterCards } from '../db/user-cards.js'
 import { createUser, findUserByGoogleSub } from '../db/users.js'
 
 const createUserSchema = z.object({
@@ -82,6 +82,21 @@ export function registerUserRoutes(
     }
 
     const cards = await findUserCards(db, user.id)
+
+    return { cards }
+  })
+
+  app.get('/api/users/me/collection', async (request, reply) => {
+    const user = await findUserByGoogleSub(db, request.user.sub)
+
+    if (!user) {
+      return reply.code(404).send({
+        error: 'USER_NOT_FOUND',
+        message: 'Create a username before loading your collection',
+      })
+    }
+
+    const cards = await findCollectionCards(db, user.id)
 
     return { cards }
   })

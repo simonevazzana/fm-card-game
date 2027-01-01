@@ -118,3 +118,90 @@ export async function findUserCards(
 
   return result.rows
 }
+
+
+export type CollectionOwnedCard = UserCard & {
+  owned: true
+}
+
+export type CollectionUnownedCard = {
+  id: string
+  fmVersion: number
+  name: string
+  positions: string[]
+  team: string
+  season: string
+  overall: number
+  quantity: 0
+  owned: false
+}
+
+export type CollectionCard = CollectionOwnedCard | CollectionUnownedCard
+
+type CollectionCardRow = UserCard & {
+  quantity: number
+}
+
+export async function findCollectionCards (
+  db: Queryable,
+  userId: number,
+): Promise<CollectionCard[]> {
+  const result = await db.query<CollectionCardRow>(
+    `
+      SELECT
+        c.id,
+        c.fm_version AS "fmVersion",
+        c.name,
+        c.positions,
+        c.height,
+        c.team,
+        c.season,
+        c.age,
+        c.appearances,
+        c.goals,
+        c.goals_conceded AS "goalsConceded",
+        c.assists,
+        c.clean_sheets AS "cleanSheets",
+        c.avg_rating AS "avgRating",
+        c.avg_fanta_rating AS "avgFantaRating",
+        c.mental,
+        c.physical,
+        c.technical,
+        c.shooting,
+        c.defence,
+        c.goalkeeper,
+        c.overall,
+        c.rarity,
+        COALESCE(uc.quantity, 0)::int AS quantity
+      FROM cards c
+      LEFT JOIN user_cards uc
+        ON uc.card_id = c.id AND uc.user_id = $1
+      ORDER BY
+        c.fm_version DESC,
+        c.team ASC,
+        c.season ASC,
+        c.overall DESC,
+        c.name ASC,
+        c.id ASC
+    `,
+    [userId],
+  )
+
+  return result.rows.map((row): CollectionCard => {
+    if (row.quantity > 0) {
+      return { ...row, owned: true }
+    }
+
+    return {
+      id: row.id,
+      fmVersion: row.fmVersion,
+      name: row.name,
+      positions: row.positions,
+      team: row.team,
+      season: row.season,
+      overall: row.overall,
+      quantity: 0,
+      owned: false,
+    }
+  })
+}
