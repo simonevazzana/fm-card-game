@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { nationalityFlag } from '../lib/flags.ts'
 import { formatSeason } from '../lib/format.ts'
 import { CardDetail } from './CardDetail.tsx'
 import { PlayerCard, type PlayerCardData } from './PlayerCard.tsx'
@@ -11,6 +12,7 @@ type UnownedCollectionCard = {
   id: string
   fmVersion: number
   name: string
+  nationality: string
   positions: string[]
   team: string
   season: string
@@ -78,6 +80,15 @@ function UnownedCard ({ card }: { card: UnownedCollectionCard }) {
           {card.team} · {formatSeason(card.season)}
         </p>
       </footer>
+      <span className='player-card__corner'>
+        <span
+          className='player-card__flag'
+          title={card.nationality}
+          aria-label={card.nationality}
+        >
+          {nationalityFlag(card.nationality)}
+        </span>
+      </span>
     </article>
   )
 }

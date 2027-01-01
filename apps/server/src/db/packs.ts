@@ -30,6 +30,7 @@ const PACK_CARD_COLUMNS = `
   player_id AS "playerId",
   fm_version AS "fmVersion",
   name,
+  nationality,
   positions,
   height,
   team,

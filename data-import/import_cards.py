@@ -24,6 +24,7 @@ COLUMNS = (
     "player_id",
     "fm_version",
     "name",
+    "nationality",
     "positions",
     "height",
     "team",
@@ -52,6 +53,7 @@ CREATE TABLE IF NOT EXISTS cards (
     player_id INTEGER NOT NULL,
     fm_version INTEGER NOT NULL,
     name TEXT NOT NULL,
+    nationality TEXT NOT NULL,
     positions TEXT[] NOT NULL,
     height INTEGER NOT NULL,
     team TEXT NOT NULL,
@@ -186,6 +188,13 @@ def get_fm_version(card):
     return int(fm_version)
 
 
+def get_nationality(card):
+    nationality = card.get("Nationality", card.get("nationality"))
+    if not nationality:
+        raise ValueError(f"Missing nationality for player '{card['name']}'")
+    return str(nationality)
+
+
 def make_row(card, player_id, season, age, rarity, stats, ratings):
     season = short_season(season)
     return (
@@ -193,6 +202,7 @@ def make_row(card, player_id, season, age, rarity, stats, ratings):
         player_id,
         get_fm_version(card),
         card["name"],
+        get_nationality(card),
         card["positions"],
         card["height"],
         card["team"],

@@ -15,6 +15,7 @@ export type UserCard = {
   id: string
   fmVersion: number
   name: string
+  nationality: string
   positions: string[]
   height: number
   team: string
@@ -87,6 +88,7 @@ export async function findUserCards(
         c.id,
         c.fm_version AS "fmVersion",
         c.name,
+        c.nationality,
         c.positions,
         c.height,
         c.team,
@@ -128,6 +130,7 @@ export type CollectionUnownedCard = {
   id: string
   fmVersion: number
   name: string
+  nationality: string
   positions: string[]
   team: string
   season: string
@@ -152,6 +155,7 @@ export async function findCollectionCards (
         c.id,
         c.fm_version AS "fmVersion",
         c.name,
+        c.nationality,
         c.positions,
         c.height,
         c.team,
@@ -196,6 +200,7 @@ export async function findCollectionCards (
       id: row.id,
       fmVersion: row.fmVersion,
       name: row.name,
+      nationality: row.nationality,
       positions: row.positions,
       team: row.team,
       season: row.season,

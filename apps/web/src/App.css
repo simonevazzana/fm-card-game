@@ -1614,21 +1614,33 @@
   }
 }
 
-.player-card__quantity {
+.player-card__corner {
   position: absolute;
   z-index: 4;
   right: 0.42rem;
-  bottom: 0.38rem;
+  bottom: 0.34rem;
+  display: flex;
+  align-items: center;
+  gap: 0.28rem;
+  pointer-events: none;
+}
+
+.player-card__quantity {
   padding: 0.16rem 0.34rem;
   color: #0b251a;
   font-size: 0.56rem;
   font-weight: 900;
   font-variant-numeric: tabular-nums;
   line-height: 1;
-  pointer-events: none;
   border-radius: 999px;
   background: #fff;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);
+}
+
+.player-card__flag {
+  font-size: 0.78rem;
+  line-height: 1;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.45));
 }
 
 .binder-list {

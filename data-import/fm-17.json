@@ -2,6 +2,7 @@
 [
   {
     "name": "Aaron Crump",
+    "Nationality": "New Zealand",
     "positions": [
       "Cc",
       "Trq"
@@ -37,6 +38,7 @@
   },
   {
     "name": "Abdou Diakhate",
+    "Nationality": "Senegal",
     "positions": [
       "M",
       "Cc"
@@ -67,6 +69,7 @@
   },
   {
     "name": "Abdou Diakhate",
+    "Nationality": "Senegal",
     "positions": [
       "M",
       "Cc"
@@ -97,6 +100,7 @@
   },
   {
     "name": "Abdou Diakhate",
+    "Nationality": "Senegal",
     "positions": [
       "M",
       "Cc"
@@ -127,6 +131,7 @@
   },
   {
     "name": "Abdou Diakhate",
+    "Nationality": "Senegal",
     "positions": [
       "M",
       "Cc"
@@ -157,6 +162,7 @@
   },
   {
     "name": "Andreas Beutel",
+    "Nationality": "Germany",
     "positions": [
       "M",
       "Cc",
@@ -195,6 +201,7 @@
   },
   {
     "name": "Andreas Beutel",
+    "Nationality": "Germany",
     "positions": [
       "M",
       "Cc",
@@ -226,6 +233,7 @@
   },
   {
     "name": "Andreas Beutel",
+    "Nationality": "Germany",
     "positions": [
       "M",
       "Cc",
@@ -257,6 +265,7 @@
   },
   {
     "name": "Andreas Beutel",
+    "Nationality": "Germany",
     "positions": [
       "M",
       "Cc",
@@ -288,6 +297,7 @@
   },
   {
     "name": "António Gaspar",
+    "Nationality": "Portugal",
     "positions": [
       "Pc"
     ],
@@ -323,6 +333,7 @@
   },
   {
     "name": "António Gaspar",
+    "Nationality": "Portugal",
     "positions": [
       "Pc"
     ],
@@ -352,6 +363,7 @@
   },
   {
     "name": "António Gaspar",
+    "Nationality": "Portugal",
     "positions": [
       "Pc"
     ],
@@ -381,6 +393,7 @@
   },
   {
     "name": "António Gaspar",
+    "Nationality": "Portugal",
     "positions": [
       "Pc"
     ],
@@ -410,6 +423,7 @@
   },
   {
     "name": "Ariel Alves",
+    "Nationality": "Argentina",
     "positions": [
       "Dc",
       "M",
@@ -447,6 +461,7 @@
   },
   {
     "name": "Ariel Alves",
+    "Nationality": "Argentina",
     "positions": [
       "Dc",
       "M",
@@ -483,6 +498,7 @@
   },
   {
     "name": "Ariel Alves",
+    "Nationality": "Argentina",
     "positions": [
       "Dc",
       "M",
@@ -514,6 +530,7 @@
   },
   {
     "name": "Ariel Alves",
+    "Nationality": "Argentina",
     "positions": [
       "Dc",
       "M",
@@ -545,6 +562,7 @@
   },
   {
     "name": "Artur Walther",
+    "Nationality": "Germany",
     "positions": [
       "M",
       "Cc"
@@ -575,6 +593,7 @@
   },
   {
     "name": "Artur Walther",
+    "Nationality": "Germany",
     "positions": [
       "M",
       "Cc"
@@ -605,6 +624,7 @@
   },
   {
     "name": "Bruno Cantoni",
+    "Nationality": "Argentina",
     "positions": [
       "M",
       "Cc",
@@ -636,6 +656,7 @@
   },
   {
     "name": "Bruno Cantoni",
+    "Nationality": "Argentina",
     "positions": [
       "M",
       "Cc",
@@ -667,6 +688,7 @@
   },
   {
     "name": "Carlos García",
+    "Nationality": "Spain",
     "positions": [
       "Trq",
       "Pc"
@@ -702,6 +724,7 @@
   },
   {
     "name": "Cristiano Ronaldo",
+    "Nationality": "Germany",
     "positions": [
       "Por"
     ],
@@ -735,6 +758,7 @@
   },
   {
     "name": "Daniel Medina",
+    "Nationality": "Argentina",
     "positions": [
       "Por"
     ],
@@ -762,6 +786,7 @@
   },
   {
     "name": "Demis Ruaben",
+    "Nationality": "Italy",
     "positions": [
       "Dd",
       "Dc"
@@ -797,6 +822,7 @@
   },
   {
     "name": "Demis Ruaben",
+    "Nationality": "Italy",
     "positions": [
       "Dd",
       "Dc"
@@ -827,6 +853,7 @@
   },
   {
     "name": "Emirhan Yüce",
+    "Nationality": "Turkey",
     "positions": [
       "Pc"
     ],
@@ -863,6 +890,7 @@
   },
   {
     "name": "Erich Schreckinger-Murphy",
+    "Nationality": "Germany",
     "positions": [
       "M",
       "Cc"
@@ -893,6 +921,7 @@
   },
   {
     "name": "Erik",
+    "Nationality": "Brazil",
     "positions": [
       "Por"
     ],
@@ -926,6 +955,7 @@
   },
   {
     "name": "Erik",
+    "Nationality": "Brazil",
     "positions": [
       "Por"
     ],
@@ -953,6 +983,7 @@
   },
   {
     "name": "Erwin Feik",
+    "Nationality": "Germany",
     "positions": [
       "Por"
     ],
@@ -986,6 +1017,7 @@
   },
   {
     "name": "Erwin Feik",
+    "Nationality": "Germany",
     "positions": [
       "Por"
     ],
@@ -1013,6 +1045,7 @@
   },
   {
     "name": "Erwin Feik",
+    "Nationality": "Germany",
     "positions": [
       "Por"
     ],
@@ -1040,6 +1073,7 @@
   },
   {
     "name": "Erwin Feik",
+    "Nationality": "Germany",
     "positions": [
       "Por"
     ],
@@ -1067,6 +1101,7 @@
   },
   {
     "name": "Fernando Camplone",
+    "Nationality": "Italy",
     "positions": [
       "Cc",
       "Trq"
@@ -1097,6 +1132,7 @@
   },
   {
     "name": "Fernando Camplone",
+    "Nationality": "Italy",
     "positions": [
       "Cc",
       "Trq"
@@ -1127,6 +1163,7 @@
   },
   {
     "name": "Fernando Camplone",
+    "Nationality": "Italy",
     "positions": [
       "Cc",
       "Trq"
@@ -1157,6 +1194,7 @@
   },
   {
     "name": "Fernando Camplone",
+    "Nationality": "Italy",
     "positions": [
       "Cc",
       "Trq"
@@ -1187,6 +1225,7 @@
   },
   {
     "name": "Fernando Rodrigues",
+    "Nationality": "Portugal",
     "positions": [
       "Cc",
       "Trq"
@@ -1217,6 +1256,7 @@
   },
   {
     "name": "Fernando Rodrigues",
+    "Nationality": "Portugal",
     "positions": [
       "Cc",
       "Trq"
@@ -1252,6 +1292,7 @@
   },
   {
     "name": "Frank Taylor",
+    "Nationality": "Germany",
     "positions": [
       "Cc",
       "Trq"
@@ -1282,6 +1323,7 @@
   },
   {
     "name": "Frank Taylor",
+    "Nationality": "Germany",
     "positions": [
       "Cc",
       "Trq"
@@ -1317,6 +1359,7 @@
   },
   {
     "name": "Frans Fledderus",
+    "Nationality": "Netherlands",
     "positions": [
       "Cc",
       "Trq"
@@ -1347,6 +1390,7 @@
   },
   {
     "name": "Frans Fledderus",
+    "Nationality": "Netherlands",
     "positions": [
       "Cc",
       "Trq"
@@ -1382,6 +1426,7 @@
   },
   {
     "name": "Frans Fledderus",
+    "Nationality": "Netherlands",
     "positions": [
       "Cc",
       "Trq"
@@ -1412,6 +1457,7 @@
   },
   {
     "name": "Giorgio Gentile",
+    "Nationality": "Italy",
     "positions": [
       "M",
       "Cc"
@@ -1442,6 +1488,7 @@
   },
   {
     "name": "Giorgio Gentile",
+    "Nationality": "Italy",
     "positions": [
       "M",
       "Cc"
@@ -1481,6 +1528,7 @@
   },
   {
     "name": "Ignacio Basterrechea",
+    "Nationality": "Argentina",
     "positions": [
       "Trq",
       "Ad",
@@ -1522,6 +1570,7 @@
   },
   {
     "name": "Ignacio Basterrechea",
+    "Nationality": "Argentina",
     "positions": [
       "Trq",
       "Ad",
@@ -1553,6 +1602,7 @@
   },
   {
     "name": "Ignacio Basterrechea",
+    "Nationality": "Argentina",
     "positions": [
       "Trq",
       "Ad",
@@ -1584,6 +1634,7 @@
   },
   {
     "name": "Ignacio Basterrechea",
+    "Nationality": "Argentina",
     "positions": [
       "Trq",
       "Ad",
@@ -1615,6 +1666,7 @@
   },
   {
     "name": "Johannes Pleuler",
+    "Nationality": "Germany",
     "positions": [
       "Trq",
       "Ad"
@@ -1645,6 +1697,7 @@
   },
   {
     "name": "Johannes Pleuler",
+    "Nationality": "Germany",
     "positions": [
       "Trq",
       "Ad"
@@ -1675,6 +1728,7 @@
   },
   {
     "name": "Jorge Cabarcas",
+    "Nationality": "Colombia",
     "positions": [
       "Dd",
       "Dc"
@@ -1705,6 +1759,7 @@
   },
   {
     "name": "Jorge Cabarcas",
+    "Nationality": "Colombia",
     "positions": [
       "Dd",
       "Dc"
@@ -1735,6 +1790,7 @@
   },
   {
     "name": "Jorge Cabarcas",
+    "Nationality": "Colombia",
     "positions": [
       "Dd",
       "Dc"
@@ -1765,6 +1821,7 @@
   },
   {
     "name": "Jorge Cabarcas",
+    "Nationality": "Colombia",
     "positions": [
       "Dd",
       "Dc"
@@ -1795,6 +1852,7 @@
   },
   {
     "name": "Josep Barco",
+    "Nationality": "Spain",
     "positions": [
       "Ad",
       "Pc"
@@ -1825,6 +1883,7 @@
   },
   {
     "name": "Josep Barco",
+    "Nationality": "Spain",
     "positions": [
       "Ad",
       "Pc"
@@ -1855,6 +1914,7 @@
   },
   {
     "name": "Josip Sutalo",
+    "Nationality": "Croatia",
     "positions": [
       "Dd",
       "Ds"
@@ -1885,6 +1945,7 @@
   },
   {
     "name": "Josip Sutalo",
+    "Nationality": "Croatia",
     "positions": [
       "Dd",
       "Ds"
@@ -1915,6 +1976,7 @@
   },
   {
     "name": "Josip Sutalo",
+    "Nationality": "Croatia",
     "positions": [
       "Dd",
       "Ds"
@@ -1945,6 +2007,7 @@
   },
   {
     "name": "Josip Sutalo",
+    "Nationality": "Croatia",
     "positions": [
       "Dd",
       "Ds"
@@ -1975,6 +2038,7 @@
   },
   {
     "name": "Josip Tokic",
+    "Nationality": "Croatia",
     "positions": [
       "Cc",
       "Trq"
@@ -2005,6 +2069,7 @@
   },
   {
     "name": "Josip Tokic",
+    "Nationality": "Croatia",
     "positions": [
       "Cc",
       "Trq"
@@ -2035,6 +2100,7 @@
   },
   {
     "name": "Josip Tokic",
+    "Nationality": "Croatia",
     "positions": [
       "Cc",
       "Trq"
@@ -2065,6 +2131,7 @@
   },
   {
     "name": "Josip Tokic",
+    "Nationality": "Croatia",
     "positions": [
       "Cc",
       "Trq"
@@ -2095,6 +2162,7 @@
   },
   {
     "name": "José López",
+    "Nationality": "Argentina",
     "positions": [
       "Trq",
       "Ad"
@@ -2125,6 +2193,7 @@
   },
   {
     "name": "José López",
+    "Nationality": "Argentina",
     "positions": [
       "Trq",
       "Ad"
@@ -2155,6 +2224,7 @@
   },
   {
     "name": "José López",
+    "Nationality": "Argentina",
     "positions": [
       "Trq",
       "Ad"
@@ -2185,6 +2255,7 @@
   },
   {
     "name": "José López",
+    "Nationality": "Argentina",
     "positions": [
       "Trq",
       "Ad"
@@ -2215,6 +2286,7 @@
   },
   {
     "name": "Jovan Rankovic",
+    "Nationality": "Serbia",
     "positions": [
       "Pc"
     ],
@@ -2244,6 +2316,7 @@
   },
   {
     "name": "Jovan Rankovic",
+    "Nationality": "Serbia",
     "positions": [
       "Pc"
     ],
@@ -2273,6 +2346,7 @@
   },
   {
     "name": "Karsten Engels",
+    "Nationality": "Germany",
     "positions": [
       "Cc",
       "Trq",
@@ -2309,6 +2383,7 @@
   },
   {
     "name": "Koen Deceuninck",
+    "Nationality": "Belgium",
     "positions": [
       "Dc",
       "M"
@@ -2339,6 +2414,7 @@
   },
   {
     "name": "Koen Deceuninck",
+    "Nationality": "Belgium",
     "positions": [
       "Dc",
       "M"
@@ -2369,6 +2445,7 @@
   },
   {
     "name": "Lucas Torreira",
+    "Nationality": "Uruguay",
     "positions": [
       "Dc",
       "M",
@@ -2405,6 +2482,7 @@
   },
   {
     "name": "Lucas Torreira",
+    "Nationality": "Uruguay",
     "positions": [
       "Dc",
       "M",
@@ -2436,6 +2514,7 @@
   },
   {
     "name": "Marius Wegner",
+    "Nationality": "Germany",
     "positions": [
       "Cc",
       "Trq",
@@ -2467,6 +2546,7 @@
   },
   {
     "name": "Marius Wegner",
+    "Nationality": "Germany",
     "positions": [
       "Cc",
       "Trq",
@@ -2498,6 +2578,7 @@
   },
   {
     "name": "Maurizio Notari",
+    "Nationality": "Italy",
     "positions": [
       "Trq",
       "Pc"
@@ -2533,6 +2614,7 @@
   },
   {
     "name": "Maurizio Notari",
+    "Nationality": "Italy",
     "positions": [
       "Trq",
       "Pc"
@@ -2563,6 +2645,7 @@
   },
   {
     "name": "Maxence Maillard",
+    "Nationality": "France",
     "positions": [
       "Pc"
     ],
@@ -2598,6 +2681,7 @@
   },
   {
     "name": "Maxence Maillard",
+    "Nationality": "France",
     "positions": [
       "Pc"
     ],
@@ -2627,6 +2711,7 @@
   },
   {
     "name": "Maxence Maillard",
+    "Nationality": "France",
     "positions": [
       "Pc"
     ],
@@ -2661,6 +2746,7 @@
   },
   {
     "name": "Maxence Maillard",
+    "Nationality": "France",
     "positions": [
       "Pc"
     ],
@@ -2690,6 +2776,7 @@
   },
   {
     "name": "Mehdi Benkouider",
+    "Nationality": "Algeria",
     "positions": [
       "Dd",
       "Ds"
@@ -2720,6 +2807,7 @@
   },
   {
     "name": "Mehdi Benkouider",
+    "Nationality": "Algeria",
     "positions": [
       "Dd",
       "Ds"
@@ -2750,6 +2838,7 @@
   },
   {
     "name": "Mehdi Benkouider",
+    "Nationality": "Algeria",
     "positions": [
       "Dd",
       "Ds"
@@ -2780,6 +2869,7 @@
   },
   {
     "name": "Michael Kalala",
+    "Nationality": "France",
     "positions": [
       "Ad",
       "Pc"
@@ -2815,6 +2905,7 @@
   },
   {
     "name": "Miguel Candela",
+    "Nationality": "Spain",
     "positions": [
       "Ds"
     ],
@@ -2844,6 +2935,7 @@
   },
   {
     "name": "Miguel Candela",
+    "Nationality": "Spain",
     "positions": [
       "Ds"
     ],
@@ -2873,6 +2965,7 @@
   },
   {
     "name": "Miguel Rodrigues",
+    "Nationality": "Portugal",
     "positions": [
       "As",
       "Ad"
@@ -2909,6 +3002,7 @@
   },
   {
     "name": "Miguel Rodrigues",
+    "Nationality": "Portugal",
     "positions": [
       "As",
       "Ad"
@@ -2939,6 +3033,7 @@
   },
   {
     "name": "Mirko Rocic",
+    "Nationality": "Croatia",
     "positions": [
       "M",
       "Cc"
@@ -2969,6 +3064,7 @@
   },
   {
     "name": "Mirko Rocic",
+    "Nationality": "Croatia",
     "positions": [
       "M",
       "Cc"
@@ -2999,6 +3095,7 @@
   },
   {
     "name": "Mohammed Njoku",
+    "Nationality": "England",
     "positions": [
       "Cc",
       "Trq",
@@ -3030,6 +3127,7 @@
   },
   {
     "name": "Mohammed Njoku",
+    "Nationality": "England",
     "positions": [
       "Cc",
       "Trq",
@@ -3061,6 +3159,7 @@
   },
   {
     "name": "Mohammed Njoku",
+    "Nationality": "England",
     "positions": [
       "Cc",
       "Trq",
@@ -3092,6 +3191,7 @@
   },
   {
     "name": "Mohammed Njoku",
+    "Nationality": "England",
     "positions": [
       "Cc",
       "Trq",
@@ -3123,6 +3223,7 @@
   },
   {
     "name": "Moses Tetteh",
+    "Nationality": "Germany",
     "positions": [
       "Trq",
       "As",
@@ -3160,6 +3261,7 @@
   },
   {
     "name": "Nick Clarence",
+    "Nationality": "England",
     "positions": [
       "As",
       "Pc"
@@ -3190,6 +3292,7 @@
   },
   {
     "name": "Nick Clarence",
+    "Nationality": "England",
     "positions": [
       "As",
       "Pc"
@@ -3225,6 +3328,7 @@
   },
   {
     "name": "Nick Clarence",
+    "Nationality": "England",
     "positions": [
       "As",
       "Pc"
@@ -3255,6 +3359,7 @@
   },
   {
     "name": "Nick Clarence",
+    "Nationality": "England",
     "positions": [
       "As",
       "Pc"
@@ -3285,6 +3390,7 @@
   },
   {
     "name": "Ottavio Pezzini",
+    "Nationality": "Italy",
     "positions": [
       "Dd",
       "Dc"
@@ -3315,6 +3421,7 @@
   },
   {
     "name": "Ottavio Pezzini",
+    "Nationality": "Italy",
     "positions": [
       "Dd",
       "Dc"
@@ -3345,6 +3452,7 @@
   },
   {
     "name": "Ousmane Dembélé",
+    "Nationality": "France",
     "positions": [
       "Trq",
       "As",
@@ -3381,6 +3489,7 @@
   },
   {
     "name": "Pablo Miranda",
+    "Nationality": "Uruguay",
     "positions": [
       "Cc",
       "Trq",
@@ -3412,6 +3521,7 @@
   },
   {
     "name": "Philipp Mayer",
+    "Nationality": "Germany",
     "positions": [
       "Dd",
       "Ds",
@@ -3443,6 +3553,7 @@
   },
   {
     "name": "Philipp Mayer",
+    "Nationality": "Germany",
     "positions": [
       "Dd",
       "Ds",
@@ -3474,6 +3585,7 @@
   },
   {
     "name": "Philipp Mayer",
+    "Nationality": "Germany",
     "positions": [
       "Dd",
       "Ds",
@@ -3505,6 +3617,7 @@
   },
   {
     "name": "Philipp Mayer",
+    "Nationality": "Germany",
     "positions": [
       "Dd",
       "Ds",
@@ -3536,6 +3649,7 @@
   },
   {
     "name": "Roberto Muñoz",
+    "Nationality": "Spain",
     "positions": [
       "M",
       "Cc"
@@ -3566,6 +3680,7 @@
   },
   {
     "name": "Robin Franken",
+    "Nationality": "Germany",
     "positions": [
       "Por"
     ],
@@ -3593,6 +3708,7 @@
   },
   {
     "name": "Robin Franken",
+    "Nationality": "Germany",
     "positions": [
       "Por"
     ],
@@ -3620,6 +3736,7 @@
   },
   {
     "name": "Sandro Castellani",
+    "Nationality": "Italy",
     "positions": [
       "Dd",
       "Dc"
@@ -3650,6 +3767,7 @@
   },
   {
     "name": "Sandro Castellani",
+    "Nationality": "Italy",
     "positions": [
       "Dd",
       "Dc"
@@ -3680,6 +3798,7 @@
   },
   {
     "name": "Sebastian Carluccio",
+    "Nationality": "Italy",
     "positions": [
       "Dd",
       "Dc",
@@ -3718,6 +3837,7 @@
   },
   {
     "name": "Sebastian Carluccio",
+    "Nationality": "Italy",
     "positions": [
       "Dd",
       "Dc",
@@ -3750,6 +3870,7 @@
   },
   {
     "name": "Sebastian Carluccio",
+    "Nationality": "Italy",
     "positions": [
       "Dd",
       "Dc",
@@ -3782,6 +3903,7 @@
   },
   {
     "name": "Sebastian Carluccio",
+    "Nationality": "Italy",
     "positions": [
       "Dd",
       "Dc",
@@ -3814,6 +3936,7 @@
   },
   {
     "name": "Sebastian Hesselbach",
+    "Nationality": "Germany",
     "positions": [
       "Dd",
       "Ds"
@@ -3844,6 +3967,7 @@
   },
   {
     "name": "Sebastian Hesselbach",
+    "Nationality": "Germany",
     "positions": [
       "Dd",
       "Ds"
@@ -3874,6 +3998,7 @@
   },
   {
     "name": "Simone Mazzocchi",
+    "Nationality": "Italy",
     "positions": [
       "Trq",
       "Pc"
@@ -3904,6 +4029,7 @@
   },
   {
     "name": "Sinisa Curic",
+    "Nationality": "Croatia",
     "positions": [
       "Pc"
     ],
@@ -3933,6 +4059,7 @@
   },
   {
     "name": "Sinisa Curic",
+    "Nationality": "Croatia",
     "positions": [
       "Pc"
     ],
@@ -3962,6 +4089,7 @@
   },
   {
     "name": "Sinisa Curic",
+    "Nationality": "Croatia",
     "positions": [
       "Pc"
     ],
@@ -3991,6 +4119,7 @@
   },
   {
     "name": "Sinisa Curic",
+    "Nationality": "Croatia",
     "positions": [
       "Pc"
     ],
@@ -4020,6 +4149,7 @@
   },
   {
     "name": "Stefan Ratkovic",
+    "Nationality": "Serbia",
     "positions": [
       "Por"
     ],
@@ -4047,6 +4177,7 @@
   },
   {
     "name": "Sven Kraft",
+    "Nationality": "Germany",
     "positions": [
       "Dc",
       "Ds"
@@ -4077,6 +4208,7 @@
   },
   {
     "name": "Sven Kraft",
+    "Nationality": "Germany",
     "positions": [
       "Dc",
       "Ds"
@@ -4107,6 +4239,7 @@
   },
   {
     "name": "Sven Kraft",
+    "Nationality": "Germany",
     "positions": [
       "Dc",
       "Ds"
@@ -4142,6 +4275,7 @@
   },
   {
     "name": "Sven Kraft",
+    "Nationality": "Germany",
     "positions": [
       "Dc",
       "Ds"
@@ -4172,6 +4306,7 @@
   },
   {
     "name": "Sékou Koïta",
+    "Nationality": "Mali",
     "positions": [
       "Pc"
     ],
@@ -4207,6 +4342,7 @@
   },
   {
     "name": "Sékou Koïta",
+    "Nationality": "Mali",
     "positions": [
       "Pc"
     ],
@@ -4236,6 +4372,7 @@
   },
   {
     "name": "Sékou Koïta",
+    "Nationality": "Mali",
     "positions": [
       "Pc"
     ],
@@ -4265,6 +4402,7 @@
   },
   {
     "name": "Sékou Koïta",
+    "Nationality": "Mali",
     "positions": [
       "Pc"
     ],
@@ -4294,6 +4432,7 @@
   },
   {
     "name": "Sérgio Guilherme",
+    "Nationality": "Portugal",
     "positions": [
       "Trq",
       "Pc"
@@ -4324,6 +4463,7 @@
   },
   {
     "name": "Thami Xulu",
+    "Nationality": "South Africa",
     "positions": [
       "Dc"
     ],
@@ -4353,6 +4493,7 @@
   },
   {
     "name": "Thami Xulu",
+    "Nationality": "South Africa",
     "positions": [
       "Dc"
     ],
@@ -4382,6 +4523,7 @@
   },
   {
     "name": "Thami Xulu",
+    "Nationality": "South Africa",
     "positions": [
       "Dc"
     ],
@@ -4411,6 +4553,7 @@
   },
   {
     "name": "Thami Xulu",
+    "Nationality": "South Africa",
     "positions": [
       "Dc"
     ],
@@ -4440,6 +4583,7 @@
   },
   {
     "name": "Turgay Yilmaz",
+    "Nationality": "Turkey",
     "positions": [
       "Ds",
       "M",
@@ -4477,6 +4621,7 @@
   },
   {
     "name": "Turgay Yilmaz",
+    "Nationality": "Turkey",
     "positions": [
       "Ds",
       "M",
@@ -4508,6 +4653,7 @@
   },
   {
     "name": "Turgay Yilmaz",
+    "Nationality": "Turkey",
     "positions": [
       "Ds",
       "M",
@@ -4539,6 +4685,7 @@
   },
   {
     "name": "Turgay Yilmaz",
+    "Nationality": "Turkey",
     "positions": [
       "Ds",
       "M",

@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { nationalityFlag } from '../lib/flags.ts'
 import { formatRating, formatSeason } from '../lib/format.ts'
 import {
   BallIcon,
@@ -21,6 +22,7 @@ export type PlayerCardData = {
   id: string
   fmVersion: number
   name: string
+  nationality: string
   positions: string[]
   height: number
   team: string
@@ -173,14 +175,23 @@ export function PlayerCard ({
         </p>
       </footer>
 
-      {card.quantity > 1 && (
+      <span className='player-card__corner'>
+        {card.quantity > 1 && (
+          <span
+            className='player-card__quantity'
+            aria-label={`Quantity: ${card.quantity}`}
+          >
+            ×{card.quantity}
+          </span>
+        )}
         <span
-          className='player-card__quantity'
-          aria-label={`Quantity: ${card.quantity}`}
+          className='player-card__flag'
+          title={card.nationality}
+          aria-label={card.nationality}
         >
-          ×{card.quantity}
+          {nationalityFlag(card.nationality)}
         </span>
-      )}
+      </span>
 
       {onSelect && (
         <button
